@@ -3,313 +3,268 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Developer Roadmaps</title>
-    <style>
-        :root {
-            --bg-color: #121212;
-            --card-bg: #1e1e1e;
-            --text-color: #ffffff;
-            --accent-color: #bb86fc;
-            --border-color: #333333;
-            --hover-bg: #2d2d2d;
-            --link-color: #64b5f6;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            padding: 20px;
-        }
-
-        .header-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 20px 40px;
-            border-bottom: 1px solid var(--border-color);
-            margin-bottom: 20px;
-        }
-
-        .logo-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 10px;
-            margin-left: auto;
-        }
-
-        .logo {
-            width: 130px;
-            height: 130px;
-            background-image: url('https://al-sabeel.net/wp-content/uploads/2020/12/b1-1.png.webp');
-            background-size: contain;
-            background-repeat: no-repeat;
-            background-position: center;
-            border: 2px solid #4DB6AC;
-            border-radius: 10px;
-        }
-
-        .nav-links {
-            display: flex;
-            flex-direction: row;
-            gap: 10px;
-            margin-top: 10px;
-        }
-
-        .nav-link {
-            display: inline-block;
-            padding: 8px 15px;
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            color: var(--link-color);
-            text-decoration: none;
-            font-size: 0.9rem;
-            transition: background-color 0.3s;
-        }
-
-        .nav-link:hover {
-            background-color: var(--hover-bg);
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        header {
-            text-align: center;
-            padding: 40px 20px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        h1 {
-            color: var(--accent-color);
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-        }
-
-        p.subtitle {
-            color: #aaaaaa;
-            font-size: 1rem;
-        }
-
-        .search-container {
-            max-width: 600px;
-            margin: 20px auto;
-        }
-
-        #searchInput {
-            width: 100%;
-            padding: 12px 20px;
-            border-radius: 8px;
-            border: 1px solid var(--border-color);
-            background-color: var(--card-bg);
-            color: var(--text-color);
-            font-size: 1rem;
-        }
-
-        .tracks-container {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 20px;
-        }
-
-        .track-card {
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            padding: 20px;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            transition: background-color 0.3s ease, transform 0.2s ease;
-            cursor: pointer;
-            text-decoration: none;
-            color: var(--text-color);
-        }
-
-        .track-card:hover {
-            background-color: var(--hover-bg);
-            transform: translateY(-5px);
-        }
-
-        .track-icon {
-            font-size: 1.5rem;
-            margin-right: 10px;
-        }
-
-        .track-name {
-            font-size: 1.2rem;
-            font-weight: 600;
-            color: var(--accent-color);
-        }
-
-        .arrow {
-            font-size: 1.2rem;
-        }
-
-        /* Full Roadmap Link */
-        .full-roadmap-link {
-            display: block;
-            text-align: center;
-            margin: 40px auto;
-            padding: 15px 25px;
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            color: var(--link-color);
-            text-decoration: none;
-            font-size: 1.1rem;
-            max-width: 300px;
-            transition: background-color 0.3s;
-        }
-
-        .full-roadmap-link:hover {
-            background-color: var(--hover-bg);
-        }
-
-        @media (max-width: 768px) {
-            .header-container {
-                flex-direction: column;
-                align-items: flex-end;
-            }
-            .logo-container {
-                margin-bottom: 10px;
-            }
-            .nav-links {
-                flex-direction: column;
-            }
-            .tracks-container {
-                grid-template-columns: 1fr;
-            }
-            h1 {
-                font-size: 2rem;
-            }
-            .full-roadmap-link {
-                max-width: 100%;
-            }
-        }
-    </style>
+    <meta name="description" content="Community created roadmaps, guides and articles to help developers grow in their career.">
+    <meta name="color-scheme" content="light dark">
+    <title>elsabeel.tech — Developer Roadmaps</title>
+    <link rel="icon" type="image/png" href="al-sabeel-logo.png">
+    <script src="scripts.js"></script>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="header-container">
-        <div class="logo-container">
-            <div class="logo"></div>
-            <div class="nav-links">
-                <a href="about.html" class="nav-link">About</a>
-                <a href="contact.html" class="nav-link">Contact</a>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="elsabeel.tech home">
+            <img class="brand-logo" src="al-sabeel-logo.png" alt="" width="32" height="42">
+            <span class="brand-name">elsabeel.tech</span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link" aria-current="page">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <button type="button" class="theme-toggle" id="themeToggle" aria-label="Theme: System. Activate to change theme." title="Theme: System">
+                <span class="theme-icon" data-theme-icon aria-hidden="true">◐</span>
+                <span class="theme-label" data-theme-label>System</span>
+            </button>
+        </nav>
+    </div>
+</header>
+
+<main id="main" class="container home">
+    <section class="hero" aria-labelledby="siteTitle">
+        <img class="hero-logo" src="al-sabeel-logo.png" alt="Al-Sabeel logo" width="84" height="111">
+        <h1 id="siteTitle">elsabeel.tech</h1>
+        <p class="subtitle">Community created roadmaps, guides and articles to help developers grow in their career.</p>
+    </section>
+
+    <section class="toolbar" aria-label="Search and filter roadmaps">
+        <div class="search-field">
+            <label class="sr-only" for="searchInput">Search roadmaps</label>
+            <input type="search" id="searchInput" placeholder="Search roadmaps, topics, or skills..." autocomplete="off" spellcheck="false">
+            <kbd class="search-hint" aria-hidden="true">/</kbd>
+        </div>
+        <div class="filters" role="group" aria-label="Filter by category">
+            <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-chip" data-filter="development" aria-pressed="false">Development</button>
+            <button type="button" class="filter-chip" data-filter="ai-data" aria-pressed="false">AI &amp; Data</button>
+            <button type="button" class="filter-chip" data-filter="cs-security" aria-pressed="false">CS &amp; Security</button>
+        </div>
+        <p class="result-count" id="resultCount" aria-live="polite">9 of 9 roadmaps</p>
+    </section>
+
+    <section class="tracks-grid" id="tracksContainer" aria-label="Roadmaps">
+        <article class="track-card" data-track="frontend" data-category="development" data-search="frontend developer web html css javascript responsive sass webpack vite testing jest cypress react vue angular redux zustand performance security cors xss">
+            <div class="track-card-head">
+                <span class="track-icon" aria-hidden="true">🖥️</span>
+                <div class="track-meta">
+                    <h2 class="track-name"><a href="frontend.html">Frontend Developer</a></h2>
+                    <p class="track-summary">Build accessible, responsive web interfaces with HTML, CSS, JavaScript, and modern frameworks.</p>
+                </div>
             </div>
-        </div>
+            <div class="track-progress" data-track-progress="frontend" data-total="12">
+                <div class="progress-row">
+                    <span data-progress-text>Not started</span>
+                    <span class="progress-pct" data-progress-percent>0%</span>
+                </div>
+                <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Frontend Developer progress"><span class="progress-fill"></span></div>
+            </div>
+            <div class="track-actions">
+                <a href="frontend.html" class="track-open">Open roadmap <span aria-hidden="true">→</span></a>
+                <button type="button" class="track-preview" data-preview="frontend" aria-haspopup="dialog">Quick preview</button>
+            </div>
+        </article>
+
+        <article class="track-card" data-track="backend" data-category="development" data-search="backend developer server api http rest node python java spring databases sql nosql authentication oauth jwt microservices rabbitmq kafka redis caching devops docker kubernetes system design">
+            <div class="track-card-head">
+                <span class="track-icon" aria-hidden="true">⚙️</span>
+                <div class="track-meta">
+                    <h2 class="track-name"><a href="backend.html">Backend Developer</a></h2>
+                    <p class="track-summary">Design APIs, databases, and reliable server systems with modern backend tools.</p>
+                </div>
+            </div>
+            <div class="track-progress" data-track-progress="backend" data-total="12">
+                <div class="progress-row">
+                    <span data-progress-text>Not started</span>
+                    <span class="progress-pct" data-progress-percent>0%</span>
+                </div>
+                <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Backend Developer progress"><span class="progress-fill"></span></div>
+            </div>
+            <div class="track-actions">
+                <a href="backend.html" class="track-open">Open roadmap <span aria-hidden="true">→</span></a>
+                <button type="button" class="track-preview" data-preview="backend" aria-haspopup="dialog">Quick preview</button>
+            </div>
+        </article>
+
+        <article class="track-card" data-track="cs" data-category="cs-security" data-search="computer science cs programming fundamentals data structures algorithms oop databases operating systems networks system design compilers artificial intelligence security">
+            <div class="track-card-head">
+                <span class="track-icon" aria-hidden="true">🧠</span>
+                <div class="track-meta">
+                    <h2 class="track-name"><a href="cs.html">Computer Science</a></h2>
+                    <p class="track-summary">Strengthen your foundations in algorithms, systems, networks, and computer science.</p>
+                </div>
+            </div>
+            <div class="track-progress" data-track-progress="cs" data-total="12">
+                <div class="progress-row">
+                    <span data-progress-text>Not started</span>
+                    <span class="progress-pct" data-progress-percent>0%</span>
+                </div>
+                <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Computer Science progress"><span class="progress-fill"></span></div>
+            </div>
+            <div class="track-actions">
+                <a href="cs.html" class="track-open">Open roadmap <span aria-hidden="true">→</span></a>
+                <button type="button" class="track-preview" data-preview="cs" aria-haspopup="dialog">Quick preview</button>
+            </div>
+        </article>
+
+        <article class="track-card" data-track="ai" data-category="ai-data" data-search="ai engineer artificial intelligence mathematics python machine learning deep learning nlp computer vision generative ai mlops ethics reinforcement learning">
+            <div class="track-card-head">
+                <span class="track-icon" aria-hidden="true">🤖</span>
+                <div class="track-meta">
+                    <h2 class="track-name"><a href="ai.html">AI Engineer</a></h2>
+                    <p class="track-summary">Learn the math, Python, and applied skills to build and deploy AI systems.</p>
+                </div>
+            </div>
+            <div class="track-progress" data-track-progress="ai" data-total="12">
+                <div class="progress-row">
+                    <span data-progress-text>Not started</span>
+                    <span class="progress-pct" data-progress-percent>0%</span>
+                </div>
+                <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="AI Engineer progress"><span class="progress-fill"></span></div>
+            </div>
+            <div class="track-actions">
+                <a href="ai.html" class="track-open">Open roadmap <span aria-hidden="true">→</span></a>
+                <button type="button" class="track-preview" data-preview="ai" aria-haspopup="dialog">Quick preview</button>
+            </div>
+        </article>
+
+        <article class="track-card" data-track="ml" data-category="ai-data" data-search="machine learning ml mathematics python algorithms supervised unsupervised evaluation feature engineering ensemble xgboost tuning deep learning mlops time series reinforcement learning">
+            <div class="track-card-head">
+                <span class="track-icon" aria-hidden="true">📊</span>
+                <div class="track-meta">
+                    <h2 class="track-name"><a href="ml.html">Machine Learning</a></h2>
+                    <p class="track-summary">Understand core machine learning, from data preparation to model deployment.</p>
+                </div>
+            </div>
+            <div class="track-progress" data-track-progress="ml" data-total="12">
+                <div class="progress-row">
+                    <span data-progress-text>Not started</span>
+                    <span class="progress-pct" data-progress-percent>0%</span>
+                </div>
+                <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Machine Learning progress"><span class="progress-fill"></span></div>
+            </div>
+            <div class="track-actions">
+                <a href="ml.html" class="track-open">Open roadmap <span aria-hidden="true">→</span></a>
+                <button type="button" class="track-preview" data-preview="ml" aria-haspopup="dialog">Quick preview</button>
+            </div>
+        </article>
+
+        <article class="track-card" data-track="dl" data-category="ai-data" data-search="deep learning neural networks python tensorflow pytorch cnn rnn lstm transfer learning gans transformers nlp mlops reinforcement learning">
+            <div class="track-card-head">
+                <span class="track-icon" aria-hidden="true">🧬</span>
+                <div class="track-meta">
+                    <h2 class="track-name"><a href="dl.html">Deep Learning</a></h2>
+                    <p class="track-summary">Explore neural networks, CNNs, transformers, and generative models.</p>
+                </div>
+            </div>
+            <div class="track-progress" data-track-progress="dl" data-total="12">
+                <div class="progress-row">
+                    <span data-progress-text>Not started</span>
+                    <span class="progress-pct" data-progress-percent>0%</span>
+                </div>
+                <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Deep Learning progress"><span class="progress-fill"></span></div>
+            </div>
+            <div class="track-actions">
+                <a href="dl.html" class="track-open">Open roadmap <span aria-hidden="true">→</span></a>
+                <button type="button" class="track-preview" data-preview="dl" aria-haspopup="dialog">Quick preview</button>
+            </div>
+        </article>
+
+        <article class="track-card" data-track="security" data-category="cs-security" data-search="cyber security networking operating systems cryptography web application security network security penetration testing vapt nmap wireshark burp suite reverse engineering malware analysis incident response forensics iso 27001 nist">
+            <div class="track-card-head">
+                <span class="track-icon" aria-hidden="true">🛡️</span>
+                <div class="track-meta">
+                    <h2 class="track-name"><a href="security.html">Cyber Security</a></h2>
+                    <p class="track-summary">Practice networking, cryptography, web security, and penetration testing.</p>
+                </div>
+            </div>
+            <div class="track-progress" data-track-progress="security" data-total="12">
+                <div class="progress-row">
+                    <span data-progress-text>Not started</span>
+                    <span class="progress-pct" data-progress-percent>0%</span>
+                </div>
+                <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Cyber Security progress"><span class="progress-fill"></span></div>
+            </div>
+            <div class="track-actions">
+                <a href="security.html" class="track-open">Open roadmap <span aria-hidden="true">→</span></a>
+                <button type="button" class="track-preview" data-preview="security" aria-haspopup="dialog">Quick preview</button>
+            </div>
+        </article>
+
+        <article class="track-card" data-track="ds" data-category="ai-data" data-search="data science mathematics statistics python pandas numpy visualization matplotlib seaborn machine learning data cleaning big data spark hadoop cloud aws gcp azure mlops">
+            <div class="track-card-head">
+                <span class="track-icon" aria-hidden="true">📈</span>
+                <div class="track-meta">
+                    <h2 class="track-name"><a href="ds.html">Data Science</a></h2>
+                    <p class="track-summary">Turn data into insight with statistics, Python, visualization, and ML.</p>
+                </div>
+            </div>
+            <div class="track-progress" data-track-progress="ds" data-total="12">
+                <div class="progress-row">
+                    <span data-progress-text>Not started</span>
+                    <span class="progress-pct" data-progress-percent>0%</span>
+                </div>
+                <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Data Science progress"><span class="progress-fill"></span></div>
+            </div>
+            <div class="track-actions">
+                <a href="ds.html" class="track-open">Open roadmap <span aria-hidden="true">→</span></a>
+                <button type="button" class="track-preview" data-preview="ds" aria-haspopup="dialog">Quick preview</button>
+            </div>
+        </article>
+
+        <article class="track-card" data-track="da" data-category="ai-data" data-search="data analysis analyst statistics python r pandas data manipulation visualization sql hypothesis testing excel machine learning tableau power bi spss sas data storytelling">
+            <div class="track-card-head">
+                <span class="track-icon" aria-hidden="true">🔍</span>
+                <div class="track-meta">
+                    <h2 class="track-name"><a href="da.html">Data Analysis</a></h2>
+                    <p class="track-summary">Analyze and communicate data using SQL, spreadsheets, and BI tools.</p>
+                </div>
+            </div>
+            <div class="track-progress" data-track-progress="da" data-total="12">
+                <div class="progress-row">
+                    <span data-progress-text>Not started</span>
+                    <span class="progress-pct" data-progress-percent>0%</span>
+                </div>
+                <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Data Analysis progress"><span class="progress-fill"></span></div>
+            </div>
+            <div class="track-actions">
+                <a href="da.html" class="track-open">Open roadmap <span aria-hidden="true">→</span></a>
+                <button type="button" class="track-preview" data-preview="da" aria-haspopup="dialog">Quick preview</button>
+            </div>
+        </article>
+    </section>
+
+    <p class="empty-state" id="emptyState" hidden>No roadmaps match your search. Try a different keyword or category.</p>
+
+    <div class="home-footer">
+        <a href="https://roadmap.sh/" class="full-roadmap-link" target="_blank" rel="noopener noreferrer">Full Roadmap Version</a>
     </div>
+</main>
 
-    <div class="container">
-        <header>
-            <h1>elsabeel.tech</h1>
-            <p class="subtitle">Community created roadmaps, guides and articles to help developers grow in their career.</p>
-        </header>
-
-        <div class="search-container">
-            <input type="text" id="searchInput" placeholder="Search for a track...">
+<div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+<aside class="drawer" id="trackDrawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" hidden>
+    <div class="drawer-header">
+        <div>
+            <p class="drawer-eyebrow">Roadmap preview</p>
+            <h2 id="drawerTitle">Roadmap</h2>
         </div>
-
-        <div class="tracks-container" id="tracksContainer">
-            <!-- Frontend Developer -->
-            <a href="frontend.html" class="track-card" data-track="frontend">
-                <span class="track-icon">🖥️</span>
-                <span class="track-name">Frontend Developer</span>
-                <span class="arrow">→</span>
-            </a>
-
-            <!-- Backend Developer -->
-            <a href="backend.html" class="track-card" data-track="backend">
-                <span class="track-icon">⚙️</span>
-                <span class="track-name">Backend Developer</span>
-                <span class="arrow">→</span>
-            </a>
-
-            <!-- Computer Science -->
-            <a href="cs.html" class="track-card" data-track="cs">
-                <span class="track-icon">🧠</span>
-                <span class="track-name">Computer Science</span>
-                <span class="arrow">→</span>
-            </a>
-
-            <!-- AI Engineer -->
-            <a href="ai.html" class="track-card" data-track="ai">
-                <span class="track-icon">🤖</span>
-                <span class="track-name">AI Engineer</span>
-                <span class="arrow">→</span>
-            </a>
-
-            <!-- Machine Learning -->
-            <a href="ml.html" class="track-card" data-track="ml">
-                <span class="track-icon">📊</span>
-                <span class="track-name">Machine Learning</span>
-                <span class="arrow">→</span>
-            </a>
-
-            <!-- Deep Learning -->
-            <a href="dl.html" class="track-card" data-track="dl">
-                <span class="track-icon">🧬</span>
-                <span class="track-name">Deep Learning</span>
-                <span class="arrow">→</span>
-            </a>
-
-            <!-- Security -->
-            <a href="security.html" class="track-card" data-track="security">
-                <span class="track-icon">🛡️</span>
-                <span class="track-name">Cyber Security</span>
-                <span class="arrow">→</span>
-            </a>
-
-            <!-- Data Science -->
-            <a href="ds.html" class="track-card" data-track="ds">
-                <span class="track-icon">📈</span>
-                <span class="track-name">Data Science</span>
-                <span class="arrow">→</span>
-            </a>
-
-            <!-- Data Analysis -->
-            <a href="da.html" class="track-card" data-track="da">
-                <span class="track-icon">🔍</span>
-                <span class="track-name">Data Analysis</span>
-                <span class="arrow">→</span>
-            </a>
-        </div>
+        <button type="button" class="icon-btn" id="drawerClose" aria-label="Close preview">✕</button>
     </div>
-
-    <!-- Full Roadmap Link at the bottom -->
-    <a href="https://roadmap.sh/" class="full-roadmap-link" target="_blank">Full Roadmap Version</a>
-
-    <script>
-        const searchInput = document.getElementById('searchInput');
-        const trackCards = document.querySelectorAll('.track-card');
-
-        searchInput.addEventListener('input', () => {
-            const searchTerm = searchInput.value.toLowerCase();
-            trackCards.forEach(card => {
-                const trackName = card.querySelector('.track-name').textContent.toLowerCase();
-                const trackData = card.getAttribute('data-track');
-                card.style.display = (trackName.includes(searchTerm) || trackData.includes(searchTerm)) ? 'flex' : 'none';
-            });
-        });
-
-        trackCards.forEach(card => {
-            card.addEventListener('click', (e) => {
-                if (!e.target.closest('a')) return;
-                card.style.transform = 'scale(0.98)';
-                setTimeout(() => card.style.transform = '', 150);
-            });
-        });
-    </script>
+    <p class="drawer-description" id="drawerDescription"></p>
+    <div class="drawer-progress" id="drawerProgress" hidden></div>
+    <div class="drawer-levels" id="drawerLevels"></div>
+    <div class="drawer-footer">
+        <a href="index.html" class="btn btn-primary" id="drawerOpen">Open full roadmap</a>
+    </div>
+</aside>
 </body>
 </html>

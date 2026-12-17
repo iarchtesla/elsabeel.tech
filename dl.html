@@ -3,394 +3,245 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A detailed roadmap for deep learning">
+    <meta name="color-scheme" content="light dark">
     <title>Deep Learning Roadmap</title>
-    <style>
-        :root {
-            --bg-color: #121212;
-            --card-bg: #1e1e1e;
-            --text-color: #ffffff;
-            --accent-color: #bb86fc;
-            --border-color: #333333;
-            --hover-bg: #2d2d2d;
-            --section-bg: #252526;
-            --link-color: #64b5f6;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            padding: 20px;
-        }
-
-        .header-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 20px 40px;
-            border-bottom: 1px solid var(--border-color);
-            margin-bottom: 20px;
-        }
-
-        .logo-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 10px;
-            margin-left: auto;
-        }
-
-        .logo {
-            width: 130px;
-            height: 130px;
-            background-image: url('https://al-sabeel.net/wp-content/uploads/2020/12/b1-1.png.webp');
-            background-size: contain;
-            background-repeat: no-repeat;
-            background-position: center;
-            border: 2px solid #4DB6AC;
-            border-radius: 10px;
-        }
-
-        .nav-links {
-            display: flex;
-            flex-direction: row;
-            gap: 10px;
-            margin-top: 10px;
-        }
-
-        .nav-link {
-            display: inline-block;
-            padding: 8px 15px;
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            color: #64b5f6;
-            text-decoration: none;
-            font-size: 0.9rem;
-            transition: background-color 0.3s;
-        }
-
-        .nav-link:hover {
-            background-color: var(--hover-bg);
-        }
-
-        .main-header {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            margin-bottom: 20px;
-        }
-
-        .back-link {
-            display: block;
-            margin: 0 auto 10px;
-            color: var(--link-color);
-            text-decoration: none;
-            font-size: 1rem;
-            text-align: center;
-        }
-
-        .back-link:hover {
-            text-decoration: underline;
-        }
-
-        h1 {
-            color: var(--accent-color);
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-        }
-
-        .subtitle {
-            color: #aaaaaa;
-            font-size: 1rem;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .section {
-            margin-bottom: 40px;
-            background-color: var(--section-bg);
-            border-radius: 8px;
-            padding: 20px;
-            border: 1px solid var(--border-color);
-        }
-
-        .section h2 {
-            color: var(--accent-color);
-            margin-bottom: 20px;
-            font-size: 1.5rem;
-        }
-
-        .topic {
-            margin-bottom: 20px;
-            padding-bottom: 15px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .topic h3 {
-            color: #90caf9;
-            margin-bottom: 10px;
-            font-size: 1.2rem;
-        }
-
-        .topic p {
-            color: #cccccc;
-            margin-bottom: 10px;
-        }
-
-        .resources {
-            margin-top: 10px;
-        }
-
-        .resource {
-            color: var(--link-color);
-            text-decoration: none;
-            display: block;
-            margin-bottom: 5px;
-        }
-
-        .resource:hover {
-            text-decoration: underline;
-        }
-
-        .expand-btn {
-            background-color: #333333;
-            color: white;
-            border: none;
-            padding: 10px 15px;
-            border-radius: 5px;
-            cursor: pointer;
-            margin-top: 10px;
-            transition: background-color 0.3s;
-        }
-
-        .expand-btn:hover {
-            background-color: #444444;
-        }
-
-        .resources {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s ease-out;
-        }
-
-        .resources.expanded {
-            max-height: 500px;
-        }
-
-        /* Full Roadmap Link */
-        .full-roadmap-link {
-            display: block;
-            text-align: center;
-            margin: 40px auto;
-            padding: 15px 25px;
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            color: var(--link-color);
-            text-decoration: none;
-            font-size: 1.1rem;
-            max-width: 300px;
-            transition: background-color 0.3s;
-        }
-
-        .full-roadmap-link:hover {
-            background-color: var(--hover-bg);
-        }
-
-        @media (max-width: 768px) {
-            .header-container {
-                flex-direction: column;
-                align-items: flex-end;
-            }
-            .logo-container {
-                margin-bottom: 10px;
-            }
-            .nav-links {
-                flex-direction: column;
-            }
-            .section {
-                padding: 15px;
-            }
-            .full-roadmap-link {
-                max-width: 100%;
-            }
-        }
-    </style>
+    <link rel="icon" type="image/png" href="al-sabeel-logo.png">
+    <script src="scripts.js"></script>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="header-container">
-        <div class="logo-container">
-            <div class="logo"></div>
-            <div class="nav-links">
-                <a href="about.html" class="nav-link">About</a>
-                <a href="contact.html" class="nav-link">Contact</a>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="elsabeel.tech home">
+            <img class="brand-logo" src="al-sabeel-logo.png" alt="" width="32" height="42">
+            <span class="brand-name">elsabeel.tech</span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <button type="button" class="theme-toggle" id="themeToggle" aria-label="Theme: System. Activate to change theme." title="Theme: System">
+                <span class="theme-icon" data-theme-icon aria-hidden="true">◐</span>
+                <span class="theme-label" data-theme-label>System</span>
+            </button>
+        </nav>
+    </div>
+</header>
+<main id="main" class="container roadmap">
+    <div class="roadmap-head">
+        <a href="index.html" class="back-link">← All roadmaps</a>
+        <p class="eyebrow">Roadmap</p>
+        <h1>Deep Learning Roadmap</h1>
+        <p class="subtitle">A detailed roadmap for deep learning</p>
+        <div class="roadmap-progress" data-roadmap-progress="dl">
+            <div class="progress-row">
+                <span data-progress-summary>0 of 12 topics completed</span>
+                <span class="progress-pct" data-progress-percent>0%</span>
             </div>
+            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Roadmap progress"><span class="progress-fill"></span></div>
+            <p class="progress-sub" data-progress-explored>0 explored · 12 not started</p>
+        </div>
+        <div class="roadmap-tools">
+            <button type="button" class="btn btn-secondary" id="toggleAllResources">Expand all resources</button>
+            <button type="button" class="btn btn-ghost" id="resetProgress" disabled>Reset progress</button>
         </div>
     </div>
-
-    <div class="container">
-        <div class="main-header">
-            <a href="index.html" class="back-link">← Back to Main Menu</a>
-            <h1>Deep Learning Roadmap</h1>
-            <p class="subtitle">A detailed roadmap for deep learning</p>
-        </div>
-
-        <!-- Basic Section -->
-        <div class="section">
+    <div class="roadmap-body" data-track-id="dl">
+        <section class="section">
             <h2>Basic Level</h2>
-            <div class="topic">
-                <h3>Mathematics for Deep Learning</h3>
+            <article class="topic" data-topic="mathematics-for-deep-learning">
+                <div class="topic-head">
+                    <h3>Mathematics for Deep Learning</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Mathematics for Deep Learning">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Essential mathematics like linear algebra, calculus, statistics, probability required to understand neural networks.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.khanacademy.org/math/linear-algebra" class="resource" target="_blank">Linear Algebra - Khan Academy</a>
-                    <a href="https://www.khanacademy.org/math/calculus-1" class="resource" target="_blank">Calculus - Khan Academy</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-dl-mathematics-for-deep-learning">Show resources (2)</button>
+                <div class="resources" id="res-dl-mathematics-for-deep-learning" hidden>
+                    <a href="https://www.khanacademy.org/math/linear-algebra" class="resource" target="_blank" rel="noopener noreferrer">Linear Algebra - Khan Academy</a>
+                    <a href="https://www.khanacademy.org/math/calculus-1" class="resource" target="_blank" rel="noopener noreferrer">Calculus - Khan Academy</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Programming (Python)</h3>
+            </article>
+            <article class="topic" data-topic="programming-python">
+                <div class="topic-head">
+                    <h3>Programming (Python)</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Programming (Python)">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Python with libraries like NumPy, Pandas, Matplotlib, and basic programming concepts.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.python.org/about/gettingstarted/" class="resource" target="_blank">Python Getting Started</a>
-                    <a href="https://numpy.org/doc/stable/user/quickstart.html" class="resource" target="_blank">NumPy Quickstart</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-dl-programming-python">Show resources (2)</button>
+                <div class="resources" id="res-dl-programming-python" hidden>
+                    <a href="https://www.python.org/about/gettingstarted/" class="resource" target="_blank" rel="noopener noreferrer">Python Getting Started</a>
+                    <a href="https://numpy.org/doc/stable/user/quickstart.html" class="resource" target="_blank" rel="noopener noreferrer">NumPy Quickstart</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Neural Networks Fundamentals</h3>
+            </article>
+            <article class="topic" data-topic="neural-networks-fundamentals">
+                <div class="topic-head">
+                    <h3>Neural Networks Fundamentals</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Neural Networks Fundamentals">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Understanding neural network concepts like perceptron, forward/backward propagation, etc.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.coursera.org/learn/neural-networks-deep-learning" class="resource" target="_blank">Neural Networks Course</a>
-                    <a href="https://www.3blue1brown.com/topics/neural-networks" class="resource" target="_blank">3Blue1Brown Neural Networks</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-dl-neural-networks-fundamentals">Show resources (2)</button>
+                <div class="resources" id="res-dl-neural-networks-fundamentals" hidden>
+                    <a href="https://www.coursera.org/learn/neural-networks-deep-learning" class="resource" target="_blank" rel="noopener noreferrer">Neural Networks Course</a>
+                    <a href="https://www.3blue1brown.com/topics/neural-networks" class="resource" target="_blank" rel="noopener noreferrer">3Blue1Brown Neural Networks</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Git & GitHub</h3>
+            </article>
+            <article class="topic" data-topic="git-github">
+                <div class="topic-head">
+                    <h3>Git &amp; GitHub</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Git &amp; GitHub">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Git is a version control system for tracking changes in source code. GitHub is a platform for hosting repositories and collaborating on projects.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://git-scm.com/doc" class="resource" target="_blank">Official Git Documentation</a>
-                    <a href="https://docs.github.com/en" class="resource" target="_blank">GitHub Docs</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-dl-git-github">Show resources (2)</button>
+                <div class="resources" id="res-dl-git-github" hidden>
+                    <a href="https://git-scm.com/doc" class="resource" target="_blank" rel="noopener noreferrer">Official Git Documentation</a>
+                    <a href="https://docs.github.com/en" class="resource" target="_blank" rel="noopener noreferrer">GitHub Docs</a>
                 </div>
-            </div>
-        </div>
-
-        <!-- Beyond Basic Section -->
-        <div class="section">
+            </article>
+        </section>
+        <section class="section">
             <h2>Beyond Basic</h2>
-            <div class="topic">
-                <h3>Deep Learning Frameworks (TensorFlow/PyTorch)</h3>
+            <article class="topic" data-topic="deep-learning-frameworks-tensorflow-pytorch">
+                <div class="topic-head">
+                    <h3>Deep Learning Frameworks (TensorFlow/PyTorch)</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Deep Learning Frameworks (TensorFlow/PyTorch)">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Frameworks for building and training deep neural networks.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.tensorflow.org/tutorials" class="resource" target="_blank">TensorFlow Tutorials</a>
-                    <a href="https://pytorch.org/tutorials/" class="resource" target="_blank">PyTorch Tutorials</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-dl-deep-learning-frameworks-tensorflow-pytorch">Show resources (2)</button>
+                <div class="resources" id="res-dl-deep-learning-frameworks-tensorflow-pytorch" hidden>
+                    <a href="https://www.tensorflow.org/tutorials" class="resource" target="_blank" rel="noopener noreferrer">TensorFlow Tutorials</a>
+                    <a href="https://pytorch.org/tutorials/" class="resource" target="_blank" rel="noopener noreferrer">PyTorch Tutorials</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Convolutional Neural Networks (CNN)</h3>
+            </article>
+            <article class="topic" data-topic="convolutional-neural-networks-cnn">
+                <div class="topic-head">
+                    <h3>Convolutional Neural Networks (CNN)</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Convolutional Neural Networks (CNN)">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>A type of neural network specialized for processing visual data.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.coursera.org/specializations/convolutional-neural-networks" class="resource" target="_blank">CNN Specialization</a>
-                    <a href="https://cs231n.github.io/convolutional-networks/" class="resource" target="_blank">CS231n CNN Guide</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-dl-convolutional-neural-networks-cnn">Show resources (2)</button>
+                <div class="resources" id="res-dl-convolutional-neural-networks-cnn" hidden>
+                    <a href="https://www.coursera.org/specializations/convolutional-neural-networks" class="resource" target="_blank" rel="noopener noreferrer">CNN Specialization</a>
+                    <a href="https://cs231n.github.io/convolutional-networks/" class="resource" target="_blank" rel="noopener noreferrer">CS231n CNN Guide</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Recurrent Neural Networks (RNN/LSTM)</h3>
+            </article>
+            <article class="topic" data-topic="recurrent-neural-networks-rnn-lstm">
+                <div class="topic-head">
+                    <h3>Recurrent Neural Networks (RNN/LSTM)</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Recurrent Neural Networks (RNN/LSTM)">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>A type of neural network specialized for analyzing sequential data.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.coursera.org/learn/nlp-sequence-models" class="resource" target="_blank">Sequence Models Course</a>
-                    <a href="https://colah.github.io/posts/2015-08-Understanding-LSTMs/" class="resource" target="_blank">Understanding LSTM Networks</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-dl-recurrent-neural-networks-rnn-lstm">Show resources (2)</button>
+                <div class="resources" id="res-dl-recurrent-neural-networks-rnn-lstm" hidden>
+                    <a href="https://www.coursera.org/learn/nlp-sequence-models" class="resource" target="_blank" rel="noopener noreferrer">Sequence Models Course</a>
+                    <a href="https://colah.github.io/posts/2015-08-Understanding-LSTMs/" class="resource" target="_blank" rel="noopener noreferrer">Understanding LSTM Networks</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Transfer Learning</h3>
+            </article>
+            <article class="topic" data-topic="transfer-learning">
+                <div class="topic-head">
+                    <h3>Transfer Learning</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Transfer Learning">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Using pre-trained models to improve performance on new tasks.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.tensorflow.org/tutorials/images/transfer_learning" class="resource" target="_blank">TensorFlow Transfer Learning</a>
-                    <a href="https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html" class="resource" target="_blank">PyTorch Transfer Learning</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-dl-transfer-learning">Show resources (2)</button>
+                <div class="resources" id="res-dl-transfer-learning" hidden>
+                    <a href="https://www.tensorflow.org/tutorials/images/transfer_learning" class="resource" target="_blank" rel="noopener noreferrer">TensorFlow Transfer Learning</a>
+                    <a href="https://pytorch.org/tutorials/beginner/transfer_learning_tutorial.html" class="resource" target="_blank" rel="noopener noreferrer">PyTorch Transfer Learning</a>
                 </div>
-            </div>
-        </div>
-
-        <!-- Advanced Section -->
-        <div class="section">
+            </article>
+        </section>
+        <section class="section">
             <h2>Advanced Level</h2>
-            <div class="topic">
-                <h3>Generative Adversarial Networks (GANs)</h3>
+            <article class="topic" data-topic="generative-adversarial-networks-gans">
+                <div class="topic-head">
+                    <h3>Generative Adversarial Networks (GANs)</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Generative Adversarial Networks (GANs)">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Models for generating content like images, audio, etc.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.coursera.org/specializations/generative-adversarial-networks" class="resource" target="_blank">GANs Specialization</a>
-                    <a href="https://github.com/eriklindernoren/Generative-Adversarial-Networks" class="resource" target="_blank">GANs Implementation</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-dl-generative-adversarial-networks-gans">Show resources (2)</button>
+                <div class="resources" id="res-dl-generative-adversarial-networks-gans" hidden>
+                    <a href="https://www.coursera.org/specializations/generative-adversarial-networks" class="resource" target="_blank" rel="noopener noreferrer">GANs Specialization</a>
+                    <a href="https://github.com/eriklindernoren/Generative-Adversarial-Networks" class="resource" target="_blank" rel="noopener noreferrer">GANs Implementation</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Transformers & NLP</h3>
+            </article>
+            <article class="topic" data-topic="transformers-nlp">
+                <div class="topic-head">
+                    <h3>Transformers &amp; NLP</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Transformers &amp; NLP">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Advanced models for natural language processing like BERT, GPT.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.deeplearning.ai/short-courses/" class="resource" target="_blank">Transformer Models Course</a>
-                    <a href="https://huggingface.co/course" class="resource" target="_blank">Hugging Face Course</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-dl-transformers-nlp">Show resources (2)</button>
+                <div class="resources" id="res-dl-transformers-nlp" hidden>
+                    <a href="https://www.deeplearning.ai/short-courses/" class="resource" target="_blank" rel="noopener noreferrer">Transformer Models Course</a>
+                    <a href="https://huggingface.co/course" class="resource" target="_blank" rel="noopener noreferrer">Hugging Face Course</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Reinforcement Learning</h3>
+            </article>
+            <article class="topic" data-topic="reinforcement-learning">
+                <div class="topic-head">
+                    <h3>Reinforcement Learning</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Reinforcement Learning">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>A type of ML where an agent learns by interacting with an environment.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.coursera.org/specializations/reinforcement-learning" class="resource" target="_blank">RL Specialization</a>
-                    <a href="https://spinningup.openai.com/" class="resource" target="_blank">OpenAI Spinning Up</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-dl-reinforcement-learning">Show resources (2)</button>
+                <div class="resources" id="res-dl-reinforcement-learning" hidden>
+                    <a href="https://www.coursera.org/specializations/reinforcement-learning" class="resource" target="_blank" rel="noopener noreferrer">RL Specialization</a>
+                    <a href="https://spinningup.openai.com/" class="resource" target="_blank" rel="noopener noreferrer">OpenAI Spinning Up</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>MLOps & Model Deployment</h3>
+            </article>
+            <article class="topic" data-topic="mlops-model-deployment">
+                <div class="topic-head">
+                    <h3>MLOps &amp; Model Deployment</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for MLOps &amp; Model Deployment">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Integrating ML with operations using tools like MLflow, Kubeflow, etc.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://mlflow.org/docs/latest/index.html" class="resource" target="_blank">MLflow Documentation</a>
-                    <a href="https://kubeflow.org/docs/" class="resource" target="_blank">Kubeflow Documentation</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-dl-mlops-model-deployment">Show resources (2)</button>
+                <div class="resources" id="res-dl-mlops-model-deployment" hidden>
+                    <a href="https://mlflow.org/docs/latest/index.html" class="resource" target="_blank" rel="noopener noreferrer">MLflow Documentation</a>
+                    <a href="https://kubeflow.org/docs/" class="resource" target="_blank" rel="noopener noreferrer">Kubeflow Documentation</a>
                 </div>
-            </div>
-        </div>
+            </article>
+        </section>
     </div>
-
-    <!-- Full Roadmap Link at the bottom -->
-    <a href="https://www.datacamp.com/blog/how-to-learn-deep-learning" class="full-roadmap-link" target="_blank">Full Roadmap Version</a>
-
-    <script>
-        document.querySelectorAll('.expand-btn').forEach(button => {
-            button.addEventListener('click', () => {
-                const resources = button.nextElementSibling;
-                resources.classList.toggle('expanded');
-                button.textContent = resources.classList.contains('expanded') ? 'Hide Resources' : 'Show Resources';
-            });
-        });
-    </script>
+    <div class="home-footer">
+        <a href="https://www.datacamp.com/blog/how-to-learn-deep-learning" class="full-roadmap-link" target="_blank" rel="noopener noreferrer">Full Roadmap Version</a>
+    </div>
+</main>
 </body>
 </html>
