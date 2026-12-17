@@ -3,397 +3,248 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A detailed roadmap for data science">
+    <meta name="color-scheme" content="light dark">
     <title>Data Science Roadmap</title>
-    <style>
-        :root {
-            --bg-color: #121212;
-            --card-bg: #1e1e1e;
-            --text-color: #ffffff;
-            --accent-color: #bb86fc;
-            --border-color: #333333;
-            --hover-bg: #2d2d2d;
-            --section-bg: #252526;
-            --link-color: #64b5f6;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            padding: 20px;
-        }
-
-        .header-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 20px 40px;
-            border-bottom: 1px solid var(--border-color);
-            margin-bottom: 20px;
-        }
-
-        .logo-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 10px;
-            margin-left: auto;
-        }
-
-        .logo {
-            width: 130px;
-            height: 130px;
-            background-image: url('https://al-sabeel.net/wp-content/uploads/2020/12/b1-1.png.webp');
-            background-size: contain;
-            background-repeat: no-repeat;
-            background-position: center;
-            border: 2px solid #4DB6AC;
-            border-radius: 10px;
-        }
-
-        .nav-links {
-            display: flex;
-            flex-direction: row;
-            gap: 10px;
-            margin-top: 10px;
-        }
-
-        .nav-link {
-            display: inline-block;
-            padding: 8px 15px;
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            color: #64b5f6;
-            text-decoration: none;
-            font-size: 0.9rem;
-            transition: background-color 0.3s;
-        }
-
-        .nav-link:hover {
-            background-color: var(--hover-bg);
-        }
-
-        .main-header {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            margin-bottom: 20px;
-        }
-
-        .back-link {
-            display: block;
-            margin: 0 auto 10px;
-            color: var(--link-color);
-            text-decoration: none;
-            font-size: 1rem;
-            text-align: center;
-        }
-
-        .back-link:hover {
-            text-decoration: underline;
-        }
-
-        h1 {
-            color: var(--accent-color);
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-        }
-
-        .subtitle {
-            color: #aaaaaa;
-            font-size: 1rem;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .section {
-            margin-bottom: 40px;
-            background-color: var(--section-bg);
-            border-radius: 8px;
-            padding: 20px;
-            border: 1px solid var(--border-color);
-        }
-
-        .section h2 {
-            color: var(--accent-color);
-            margin-bottom: 20px;
-            font-size: 1.5rem;
-        }
-
-        .topic {
-            margin-bottom: 20px;
-            padding-bottom: 15px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .topic h3 {
-            color: #90caf9;
-            margin-bottom: 10px;
-            font-size: 1.2rem;
-        }
-
-        .topic p {
-            color: #cccccc;
-            margin-bottom: 10px;
-        }
-
-        .resources {
-            margin-top: 10px;
-        }
-
-        .resource {
-            color: var(--link-color);
-            text-decoration: none;
-            display: block;
-            margin-bottom: 5px;
-        }
-
-        .resource:hover {
-            text-decoration: underline;
-        }
-
-        .expand-btn {
-            background-color: #333333;
-            color: white;
-            border: none;
-            padding: 10px 15px;
-            border-radius: 5px;
-            cursor: pointer;
-            margin-top: 10px;
-            transition: background-color 0.3s;
-        }
-
-        .expand-btn:hover {
-            background-color: #444444;
-        }
-
-        .resources {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s ease-out;
-        }
-
-        .resources.expanded {
-            max-height: 500px;
-        }
-
-        /* Full Roadmap Link */
-        .full-roadmap-link {
-            display: block;
-            text-align: center;
-            margin: 40px auto;
-            padding: 15px 25px;
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            color: var(--link-color);
-            text-decoration: none;
-            font-size: 1.1rem;
-            max-width: 300px;
-            transition: background-color 0.3s;
-        }
-
-        .full-roadmap-link:hover {
-            background-color: var(--hover-bg);
-        }
-
-        @media (max-width: 768px) {
-            .header-container {
-                flex-direction: column;
-                align-items: flex-end;
-            }
-            .logo-container {
-                margin-bottom: 10px;
-            }
-            .nav-links {
-                flex-direction: column;
-            }
-            .section {
-                padding: 15px;
-            }
-            .full-roadmap-link {
-                max-width: 100%;
-            }
-        }
-    </style>
+    <link rel="icon" type="image/png" href="al-sabeel-logo.png">
+    <script src="scripts.js"></script>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="header-container">
-        <div class="logo-container">
-            <div class="logo"></div>
-            <div class="nav-links">
-                <a href="about.html" class="nav-link">About</a>
-                <a href="contact.html" class="nav-link">Contact</a>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="elsabeel.tech home">
+            <img class="brand-logo" src="al-sabeel-logo.png" alt="" width="32" height="42">
+            <span class="brand-name">elsabeel.tech</span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <button type="button" class="theme-toggle" id="themeToggle" aria-label="Theme: System. Activate to change theme." title="Theme: System">
+                <span class="theme-icon" data-theme-icon aria-hidden="true">◐</span>
+                <span class="theme-label" data-theme-label>System</span>
+            </button>
+        </nav>
+    </div>
+</header>
+<main id="main" class="container roadmap">
+    <div class="roadmap-head">
+        <a href="index.html" class="back-link">← All roadmaps</a>
+        <p class="eyebrow">Roadmap</p>
+        <h1>Data Science Roadmap</h1>
+        <p class="subtitle">A detailed roadmap for data science</p>
+        <div class="roadmap-progress" data-roadmap-progress="ds">
+            <div class="progress-row">
+                <span data-progress-summary>0 of 12 topics completed</span>
+                <span class="progress-pct" data-progress-percent>0%</span>
             </div>
+            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Roadmap progress"><span class="progress-fill"></span></div>
+            <p class="progress-sub" data-progress-explored>0 explored · 12 not started</p>
+        </div>
+        <div class="roadmap-tools">
+            <button type="button" class="btn btn-secondary" id="toggleAllResources">Expand all resources</button>
+            <button type="button" class="btn btn-ghost" id="resetProgress" disabled>Reset progress</button>
         </div>
     </div>
-
-    <div class="container">
-        <div class="main-header">
-            <a href="index.html" class="back-link">← Back to Main Menu</a>
-            <h1>Data Science Roadmap</h1>
-            <p class="subtitle">A detailed roadmap for data science</p>
-        </div>
-
-        <!-- Basic Section -->
-        <div class="section">
+    <div class="roadmap-body" data-track-id="ds">
+        <section class="section">
             <h2>Basic Level</h2>
-            <div class="topic">
-                <h3>Mathematics for Data Science</h3>
+            <article class="topic" data-topic="mathematics-for-data-science">
+                <div class="topic-head">
+                    <h3>Mathematics for Data Science</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Mathematics for Data Science">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Essential mathematics like linear algebra, calculus, statistics, probability required to understand data science algorithms.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.khanacademy.org/math/linear-algebra" class="resource" target="_blank">Linear Algebra - Khan Academy</a>
-                    <a href="https://www.khanacademy.org/math/statistics-probability" class="resource" target="_blank">Statistics & Probability</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-ds-mathematics-for-data-science">Show resources (2)</button>
+                <div class="resources" id="res-ds-mathematics-for-data-science" hidden>
+                    <a href="https://www.khanacademy.org/math/linear-algebra" class="resource" target="_blank" rel="noopener noreferrer">Linear Algebra - Khan Academy</a>
+                    <a href="https://www.khanacademy.org/math/statistics-probability" class="resource" target="_blank" rel="noopener noreferrer">Statistics &amp; Probability</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Programming (Python)</h3>
+            </article>
+            <article class="topic" data-topic="programming-python">
+                <div class="topic-head">
+                    <h3>Programming (Python)</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Programming (Python)">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Python is the primary language for data science, with libraries like NumPy, Pandas, Matplotlib.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.python.org/about/gettingstarted/" class="resource" target="_blank">Python Getting Started</a>
-                    <a href="https://numpy.org/doc/stable/user/quickstart.html" class="resource" target="_blank">NumPy Quickstart</a>
-                    <a href="https://pandas.pydata.org/docs/user_guide/10min.html" class="resource" target="_blank">Pandas 10 Minutes Guide</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-ds-programming-python">Show resources (3)</button>
+                <div class="resources" id="res-ds-programming-python" hidden>
+                    <a href="https://www.python.org/about/gettingstarted/" class="resource" target="_blank" rel="noopener noreferrer">Python Getting Started</a>
+                    <a href="https://numpy.org/doc/stable/user/quickstart.html" class="resource" target="_blank" rel="noopener noreferrer">NumPy Quickstart</a>
+                    <a href="https://pandas.pydata.org/docs/user_guide/10min.html" class="resource" target="_blank" rel="noopener noreferrer">Pandas 10 Minutes Guide</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Data Manipulation & Analysis</h3>
+            </article>
+            <article class="topic" data-topic="data-manipulation-analysis">
+                <div class="topic-head">
+                    <h3>Data Manipulation &amp; Analysis</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Data Manipulation &amp; Analysis">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Skills for cleaning, transforming, and analyzing data using libraries like Pandas and NumPy.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://pandas.pydata.org/docs/user_guide/10min.html" class="resource" target="_blank">Pandas 10 Minutes Guide</a>
-                    <a href="https://numpy.org/doc/stable/user/quickstart.html" class="resource" target="_blank">NumPy Quickstart</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-ds-data-manipulation-analysis">Show resources (2)</button>
+                <div class="resources" id="res-ds-data-manipulation-analysis" hidden>
+                    <a href="https://pandas.pydata.org/docs/user_guide/10min.html" class="resource" target="_blank" rel="noopener noreferrer">Pandas 10 Minutes Guide</a>
+                    <a href="https://numpy.org/doc/stable/user/quickstart.html" class="resource" target="_blank" rel="noopener noreferrer">NumPy Quickstart</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Git & GitHub</h3>
+            </article>
+            <article class="topic" data-topic="git-github">
+                <div class="topic-head">
+                    <h3>Git &amp; GitHub</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Git &amp; GitHub">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Git is a version control system for tracking changes in source code. GitHub is a platform for hosting repositories and collaborating on projects.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://git-scm.com/doc" class="resource" target="_blank">Official Git Documentation</a>
-                    <a href="https://docs.github.com/en" class="resource" target="_blank">GitHub Docs</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-ds-git-github">Show resources (2)</button>
+                <div class="resources" id="res-ds-git-github" hidden>
+                    <a href="https://git-scm.com/doc" class="resource" target="_blank" rel="noopener noreferrer">Official Git Documentation</a>
+                    <a href="https://docs.github.com/en" class="resource" target="_blank" rel="noopener noreferrer">GitHub Docs</a>
                 </div>
-            </div>
-        </div>
-
-        <!-- Beyond Basic Section -->
-        <div class="section">
+            </article>
+        </section>
+        <section class="section">
             <h2>Beyond Basic</h2>
-            <div class="topic">
-                <h3>Statistical Analysis</h3>
+            <article class="topic" data-topic="statistical-analysis">
+                <div class="topic-head">
+                    <h3>Statistical Analysis</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Statistical Analysis">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Understanding statistical concepts and methods for data analysis, hypothesis testing, etc.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.khanacademy.org/math/statistics-probability" class="resource" target="_blank">Statistics & Probability</a>
-                    <a href="https://en.wikipedia.org/wiki/Statistical_hypothesis_testing" class="resource" target="_blank">Hypothesis Testing</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-ds-statistical-analysis">Show resources (2)</button>
+                <div class="resources" id="res-ds-statistical-analysis" hidden>
+                    <a href="https://www.khanacademy.org/math/statistics-probability" class="resource" target="_blank" rel="noopener noreferrer">Statistics &amp; Probability</a>
+                    <a href="https://en.wikipedia.org/wiki/Statistical_hypothesis_testing" class="resource" target="_blank" rel="noopener noreferrer">Hypothesis Testing</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Data Visualization</h3>
+            </article>
+            <article class="topic" data-topic="data-visualization">
+                <div class="topic-head">
+                    <h3>Data Visualization</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Data Visualization">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Creating effective visualizations using libraries like Matplotlib, Seaborn, Plotly, etc.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://matplotlib.org/stable/tutorials/index.html" class="resource" target="_blank">Matplotlib Tutorials</a>
-                    <a href="https://seaborn.pydata.org/tutorial.html" class="resource" target="_blank">Seaborn Tutorial</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-ds-data-visualization">Show resources (2)</button>
+                <div class="resources" id="res-ds-data-visualization" hidden>
+                    <a href="https://matplotlib.org/stable/tutorials/index.html" class="resource" target="_blank" rel="noopener noreferrer">Matplotlib Tutorials</a>
+                    <a href="https://seaborn.pydata.org/tutorial.html" class="resource" target="_blank" rel="noopener noreferrer">Seaborn Tutorial</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Machine Learning Fundamentals</h3>
+            </article>
+            <article class="topic" data-topic="machine-learning-fundamentals">
+                <div class="topic-head">
+                    <h3>Machine Learning Fundamentals</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Machine Learning Fundamentals">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Introduction to ML concepts like supervised/unsupervised learning, evaluation, etc.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.coursera.org/learn/machine-learning" class="resource" target="_blank">ML Course by Andrew Ng</a>
-                    <a href="https://scikit-learn.org/stable/getting_started.html" class="resource" target="_blank">Scikit-learn Guide</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-ds-machine-learning-fundamentals">Show resources (2)</button>
+                <div class="resources" id="res-ds-machine-learning-fundamentals" hidden>
+                    <a href="https://www.coursera.org/learn/machine-learning" class="resource" target="_blank" rel="noopener noreferrer">ML Course by Andrew Ng</a>
+                    <a href="https://scikit-learn.org/stable/getting_started.html" class="resource" target="_blank" rel="noopener noreferrer">Scikit-learn Guide</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Data Cleaning & Preprocessing</h3>
+            </article>
+            <article class="topic" data-topic="data-cleaning-preprocessing">
+                <div class="topic-head">
+                    <h3>Data Cleaning &amp; Preprocessing</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Data Cleaning &amp; Preprocessing">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Essential steps to prepare data before analysis or modeling.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://pandas.pydata.org/docs/user_guide/missing_data.html" class="resource" target="_blank">Pandas Missing Data</a>
-                    <a href="https://scikit-learn.org/stable/modules/preprocessing.html" class="resource" target="_blank">Scikit-learn Preprocessing</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-ds-data-cleaning-preprocessing">Show resources (2)</button>
+                <div class="resources" id="res-ds-data-cleaning-preprocessing" hidden>
+                    <a href="https://pandas.pydata.org/docs/user_guide/missing_data.html" class="resource" target="_blank" rel="noopener noreferrer">Pandas Missing Data</a>
+                    <a href="https://scikit-learn.org/stable/modules/preprocessing.html" class="resource" target="_blank" rel="noopener noreferrer">Scikit-learn Preprocessing</a>
                 </div>
-            </div>
-        </div>
-
-        <!-- Advanced Section -->
-        <div class="section">
+            </article>
+        </section>
+        <section class="section">
             <h2>Advanced Level</h2>
-            <div class="topic">
-                <h3>Deep Learning</h3>
+            <article class="topic" data-topic="deep-learning">
+                <div class="topic-head">
+                    <h3>Deep Learning</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Deep Learning">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Introduction to deep neural networks, TensorFlow/PyTorch, etc.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.deeplearning.ai/" class="resource" target="_blank">Deep Learning Specialization</a>
-                    <a href="https://pytorch.org/tutorials/" class="resource" target="_blank">PyTorch Tutorials</a>
-                    <a href="https://www.tensorflow.org/tutorials" class="resource" target="_blank">TensorFlow Tutorials</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-ds-deep-learning">Show resources (3)</button>
+                <div class="resources" id="res-ds-deep-learning" hidden>
+                    <a href="https://www.deeplearning.ai/" class="resource" target="_blank" rel="noopener noreferrer">Deep Learning Specialization</a>
+                    <a href="https://pytorch.org/tutorials/" class="resource" target="_blank" rel="noopener noreferrer">PyTorch Tutorials</a>
+                    <a href="https://www.tensorflow.org/tutorials" class="resource" target="_blank" rel="noopener noreferrer">TensorFlow Tutorials</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Big Data Technologies (Spark, Hadoop)</h3>
+            </article>
+            <article class="topic" data-topic="big-data-technologies-spark-hadoop">
+                <div class="topic-head">
+                    <h3>Big Data Technologies (Spark, Hadoop)</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Big Data Technologies (Spark, Hadoop)">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Handling and processing large datasets using distributed computing frameworks.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://spark.apache.org/docs/latest/" class="resource" target="_blank">Apache Spark Documentation</a>
-                    <a href="https://hadoop.apache.org/docs/stable/" class="resource" target="_blank">Apache Hadoop Documentation</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-ds-big-data-technologies-spark-hadoop">Show resources (2)</button>
+                <div class="resources" id="res-ds-big-data-technologies-spark-hadoop" hidden>
+                    <a href="https://spark.apache.org/docs/latest/" class="resource" target="_blank" rel="noopener noreferrer">Apache Spark Documentation</a>
+                    <a href="https://hadoop.apache.org/docs/stable/" class="resource" target="_blank" rel="noopener noreferrer">Apache Hadoop Documentation</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Cloud Platforms (AWS, GCP, Azure)</h3>
+            </article>
+            <article class="topic" data-topic="cloud-platforms-aws-gcp-azure">
+                <div class="topic-head">
+                    <h3>Cloud Platforms (AWS, GCP, Azure)</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Cloud Platforms (AWS, GCP, Azure)">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Using cloud services for data storage, processing, and machine learning.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://aws.amazon.com/sagemaker/" class="resource" target="_blank">AWS SageMaker</a>
-                    <a href="https://cloud.google.com/ai-platform" class="resource" target="_blank">Google AI Platform</a>
-                    <a href="https://azure.microsoft.com/en-us/services/machine-learning/" class="resource" target="_blank">Azure Machine Learning</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-ds-cloud-platforms-aws-gcp-azure">Show resources (3)</button>
+                <div class="resources" id="res-ds-cloud-platforms-aws-gcp-azure" hidden>
+                    <a href="https://aws.amazon.com/sagemaker/" class="resource" target="_blank" rel="noopener noreferrer">AWS SageMaker</a>
+                    <a href="https://cloud.google.com/ai-platform" class="resource" target="_blank" rel="noopener noreferrer">Google AI Platform</a>
+                    <a href="https://azure.microsoft.com/en-us/services/machine-learning/" class="resource" target="_blank" rel="noopener noreferrer">Azure Machine Learning</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Production & MLOps</h3>
+            </article>
+            <article class="topic" data-topic="production-mlops">
+                <div class="topic-head">
+                    <h3>Production &amp; MLOps</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Production &amp; MLOps">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Deploying models to production and managing the ML lifecycle.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://mlflow.org/docs/latest/index.html" class="resource" target="_blank">MLflow Documentation</a>
-                    <a href="https://kubeflow.org/docs/" class="resource" target="_blank">Kubeflow Documentation</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-ds-production-mlops">Show resources (2)</button>
+                <div class="resources" id="res-ds-production-mlops" hidden>
+                    <a href="https://mlflow.org/docs/latest/index.html" class="resource" target="_blank" rel="noopener noreferrer">MLflow Documentation</a>
+                    <a href="https://kubeflow.org/docs/" class="resource" target="_blank" rel="noopener noreferrer">Kubeflow Documentation</a>
                 </div>
-            </div>
-        </div>
+            </article>
+        </section>
     </div>
-
-    <!-- Full Roadmap Link at the bottom -->
-    <a href="https://roadmap.sh/ai-data-scientist" class="full-roadmap-link" target="_blank">Full Roadmap Version</a>
-
-    <script>
-        document.querySelectorAll('.expand-btn').forEach(button => {
-            button.addEventListener('click', () => {
-                const resources = button.nextElementSibling;
-                resources.classList.toggle('expanded');
-                button.textContent = resources.classList.contains('expanded') ? 'Hide Resources' : 'Show Resources';
-            });
-        });
-    </script>
+    <div class="home-footer">
+        <a href="https://roadmap.sh/ai-data-scientist" class="full-roadmap-link" target="_blank" rel="noopener noreferrer">Full Roadmap Version</a>
+    </div>
+</main>
 </body>
 </html>

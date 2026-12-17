@@ -3,395 +3,246 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A detailed roadmap for cybersecurity">
+    <meta name="color-scheme" content="light dark">
     <title>Security Roadmap</title>
-    <style>
-        :root {
-            --bg-color: #121212;
-            --card-bg: #1e1e1e;
-            --text-color: #ffffff;
-            --accent-color: #bb86fc;
-            --border-color: #333333;
-            --hover-bg: #2d2d2d;
-            --section-bg: #252526;
-            --link-color: #64b5f6;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            padding: 20px;
-        }
-
-        .header-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 20px 40px;
-            border-bottom: 1px solid var(--border-color);
-            margin-bottom: 20px;
-        }
-
-        .logo-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 10px;
-            margin-left: auto;
-        }
-
-        .logo {
-            width: 130px;
-            height: 130px;
-            background-image: url('https://al-sabeel.net/wp-content/uploads/2020/12/b1-1.png.webp');
-            background-size: contain;
-            background-repeat: no-repeat;
-            background-position: center;
-            border: 2px solid #4DB6AC;
-            border-radius: 10px;
-        }
-
-        .nav-links {
-            display: flex;
-            flex-direction: row;
-            gap: 10px;
-            margin-top: 10px;
-        }
-
-        .nav-link {
-            display: inline-block;
-            padding: 8px 15px;
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            color: #64b5f6;
-            text-decoration: none;
-            font-size: 0.9rem;
-            transition: background-color 0.3s;
-        }
-
-        .nav-link:hover {
-            background-color: var(--hover-bg);
-        }
-
-        .main-header {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            margin-bottom: 20px;
-        }
-
-        .back-link {
-            display: block;
-            margin: 0 auto 10px;
-            color: var(--link-color);
-            text-decoration: none;
-            font-size: 1rem;
-            text-align: center;
-        }
-
-        .back-link:hover {
-            text-decoration: underline;
-        }
-
-        h1 {
-            color: var(--accent-color);
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-        }
-
-        .subtitle {
-            color: #aaaaaa;
-            font-size: 1rem;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .section {
-            margin-bottom: 40px;
-            background-color: var(--section-bg);
-            border-radius: 8px;
-            padding: 20px;
-            border: 1px solid var(--border-color);
-        }
-
-        .section h2 {
-            color: var(--accent-color);
-            margin-bottom: 20px;
-            font-size: 1.5rem;
-        }
-
-        .topic {
-            margin-bottom: 20px;
-            padding-bottom: 15px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .topic h3 {
-            color: #90caf9;
-            margin-bottom: 10px;
-            font-size: 1.2rem;
-        }
-
-        .topic p {
-            color: #cccccc;
-            margin-bottom: 10px;
-        }
-
-        .resources {
-            margin-top: 10px;
-        }
-
-        .resource {
-            color: var(--link-color);
-            text-decoration: none;
-            display: block;
-            margin-bottom: 5px;
-        }
-
-        .resource:hover {
-            text-decoration: underline;
-        }
-
-        .expand-btn {
-            background-color: #333333;
-            color: white;
-            border: none;
-            padding: 10px 15px;
-            border-radius: 5px;
-            cursor: pointer;
-            margin-top: 10px;
-            transition: background-color 0.3s;
-        }
-
-        .expand-btn:hover {
-            background-color: #444444;
-        }
-
-        .resources {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s ease-out;
-        }
-
-        .resources.expanded {
-            max-height: 500px;
-        }
-
-        /* Full Roadmap Link */
-        .full-roadmap-link {
-            display: block;
-            text-align: center;
-            margin: 40px auto;
-            padding: 15px 25px;
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            color: var(--link-color);
-            text-decoration: none;
-            font-size: 1.1rem;
-            max-width: 300px;
-            transition: background-color 0.3s;
-        }
-
-        .full-roadmap-link:hover {
-            background-color: var(--hover-bg);
-        }
-
-        @media (max-width: 768px) {
-            .header-container {
-                flex-direction: column;
-                align-items: flex-end;
-            }
-            .logo-container {
-                margin-bottom: 10px;
-            }
-            .nav-links {
-                flex-direction: column;
-            }
-            .section {
-                padding: 15px;
-            }
-            .full-roadmap-link {
-                max-width: 100%;
-            }
-        }
-    </style>
+    <link rel="icon" type="image/png" href="al-sabeel-logo.png">
+    <script src="scripts.js"></script>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="header-container">
-        <div class="logo-container">
-            <div class="logo"></div>
-            <div class="nav-links">
-                <a href="about.html" class="nav-link">About</a>
-                <a href="contact.html" class="nav-link">Contact</a>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="elsabeel.tech home">
+            <img class="brand-logo" src="al-sabeel-logo.png" alt="" width="32" height="42">
+            <span class="brand-name">elsabeel.tech</span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <button type="button" class="theme-toggle" id="themeToggle" aria-label="Theme: System. Activate to change theme." title="Theme: System">
+                <span class="theme-icon" data-theme-icon aria-hidden="true">◐</span>
+                <span class="theme-label" data-theme-label>System</span>
+            </button>
+        </nav>
+    </div>
+</header>
+<main id="main" class="container roadmap">
+    <div class="roadmap-head">
+        <a href="index.html" class="back-link">← All roadmaps</a>
+        <p class="eyebrow">Roadmap</p>
+        <h1>Cyber Security Roadmap</h1>
+        <p class="subtitle">A detailed roadmap for cybersecurity</p>
+        <div class="roadmap-progress" data-roadmap-progress="security">
+            <div class="progress-row">
+                <span data-progress-summary>0 of 12 topics completed</span>
+                <span class="progress-pct" data-progress-percent>0%</span>
             </div>
+            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Roadmap progress"><span class="progress-fill"></span></div>
+            <p class="progress-sub" data-progress-explored>0 explored · 12 not started</p>
+        </div>
+        <div class="roadmap-tools">
+            <button type="button" class="btn btn-secondary" id="toggleAllResources">Expand all resources</button>
+            <button type="button" class="btn btn-ghost" id="resetProgress" disabled>Reset progress</button>
         </div>
     </div>
-
-    <div class="container">
-        <div class="main-header">
-            <a href="index.html" class="back-link">← Back to Main Menu</a>
-            <h1>Cyber Security Roadmap</h1>
-            <p class="subtitle">A detailed roadmap for cybersecurity</p>
-        </div>
-
-        <!-- Basic Section -->
-        <div class="section">
+    <div class="roadmap-body" data-track-id="security">
+        <section class="section">
             <h2>Basic Level</h2>
-            <div class="topic">
-                <h3>Computer Networks</h3>
+            <article class="topic" data-topic="computer-networks">
+                <div class="topic-head">
+                    <h3>Computer Networks</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Computer Networks">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Understanding network concepts like TCP/IP, HTTP/HTTPS, DNS, SSL, etc.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.youtube.com/playlist?list=PLXuWQ9AVf5nQXEVgJI1TQ6Yh2yWcA_4WY" class="resource" target="_blank">Networks Lectures (YouTube)</a>
-                    <a href="https://www.computernetworkingnotes.com/" class="resource" target="_blank">Computer Networking Notes</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-security-computer-networks">Show resources (2)</button>
+                <div class="resources" id="res-security-computer-networks" hidden>
+                    <a href="https://www.youtube.com/playlist?list=PLXuWQ9AVf5nQXEVgJI1TQ6Yh2yWcA_4WY" class="resource" target="_blank" rel="noopener noreferrer">Networks Lectures (YouTube)</a>
+                    <a href="https://www.computernetworkingnotes.com/" class="resource" target="_blank" rel="noopener noreferrer">Computer Networking Notes</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Operating Systems</h3>
+            </article>
+            <article class="topic" data-topic="operating-systems">
+                <div class="topic-head">
+                    <h3>Operating Systems</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Operating Systems">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Understanding OS concepts like process management, memory, file systems, security.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://pages.cs.wisc.edu/~remzi/OSTEP/" class="resource" target="_blank">OSTEP Book</a>
-                    <a href="https://www.youtube.com/playlist?list=PLBlnK6fEyqRiVhbXDGLXDk_OQAeuVcp2O" class="resource" target="_blank">OS Lectures (YouTube)</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-security-operating-systems">Show resources (2)</button>
+                <div class="resources" id="res-security-operating-systems" hidden>
+                    <a href="https://pages.cs.wisc.edu/~remzi/OSTEP/" class="resource" target="_blank" rel="noopener noreferrer">OSTEP Book</a>
+                    <a href="https://www.youtube.com/playlist?list=PLBlnK6fEyqRiVhbXDGLXDk_OQAeuVcp2O" class="resource" target="_blank" rel="noopener noreferrer">OS Lectures (YouTube)</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Basic Cryptography</h3>
+            </article>
+            <article class="topic" data-topic="basic-cryptography">
+                <div class="topic-head">
+                    <h3>Basic Cryptography</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Basic Cryptography">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Introduction to encryption, digital signatures, concepts like AES, RSA, Hash Functions.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.khanacademy.org/computing/computer-science/cryptography" class="resource" target="_blank">Cryptography - Khan Academy</a>
-                    <a href="https://cryptobook.nakov.com/" class="resource" target="_blank">Practical Cryptography for Developers</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-security-basic-cryptography">Show resources (2)</button>
+                <div class="resources" id="res-security-basic-cryptography" hidden>
+                    <a href="https://www.khanacademy.org/computing/computer-science/cryptography" class="resource" target="_blank" rel="noopener noreferrer">Cryptography - Khan Academy</a>
+                    <a href="https://cryptobook.nakov.com/" class="resource" target="_blank" rel="noopener noreferrer">Practical Cryptography for Developers</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Git & GitHub</h3>
+            </article>
+            <article class="topic" data-topic="git-github">
+                <div class="topic-head">
+                    <h3>Git &amp; GitHub</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Git &amp; GitHub">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Git is a version control system for tracking changes in source code. GitHub is a platform for hosting repositories and collaborating on projects.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://git-scm.com/doc" class="resource" target="_blank">Official Git Documentation</a>
-                    <a href="https://docs.github.com/en" class="resource" target="_blank">GitHub Docs</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-security-git-github">Show resources (2)</button>
+                <div class="resources" id="res-security-git-github" hidden>
+                    <a href="https://git-scm.com/doc" class="resource" target="_blank" rel="noopener noreferrer">Official Git Documentation</a>
+                    <a href="https://docs.github.com/en" class="resource" target="_blank" rel="noopener noreferrer">GitHub Docs</a>
                 </div>
-            </div>
-        </div>
-
-        <!-- Beyond Basic Section -->
-        <div class="section">
+            </article>
+        </section>
+        <section class="section">
             <h2>Beyond Basic</h2>
-            <div class="topic">
-                <h3>Web Application Security</h3>
+            <article class="topic" data-topic="web-application-security">
+                <div class="topic-head">
+                    <h3>Web Application Security</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Web Application Security">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Understanding common web application attacks like XSS, CSRF, SQL Injection, etc.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://owasp.org/www-project-top-ten/" class="resource" target="_blank">OWASP Top 10</a>
-                    <a href="https://portswigger.net/web-security" class="resource" target="_blank">Web Security Academy</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-security-web-application-security">Show resources (2)</button>
+                <div class="resources" id="res-security-web-application-security" hidden>
+                    <a href="https://owasp.org/www-project-top-ten/" class="resource" target="_blank" rel="noopener noreferrer">OWASP Top 10</a>
+                    <a href="https://portswigger.net/web-security" class="resource" target="_blank" rel="noopener noreferrer">Web Security Academy</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Network Security</h3>
+            </article>
+            <article class="topic" data-topic="network-security">
+                <div class="topic-head">
+                    <h3>Network Security</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Network Security">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Techniques to protect networks like Firewalls, IDS/IPS, VPNs, etc.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.cisco.com/c/en/us/products/security/what-is-network-security.html" class="resource" target="_blank">Cisco Network Security</a>
-                    <a href="https://www.sans.org/cyber-security-courses/network-security-fundamentals/" class="resource" target="_blank">SANS Network Security</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-security-network-security">Show resources (2)</button>
+                <div class="resources" id="res-security-network-security" hidden>
+                    <a href="https://www.cisco.com/c/en/us/products/security/what-is-network-security.html" class="resource" target="_blank" rel="noopener noreferrer">Cisco Network Security</a>
+                    <a href="https://www.sans.org/cyber-security-courses/network-security-fundamentals/" class="resource" target="_blank" rel="noopener noreferrer">SANS Network Security</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Vulnerability Assessment & Penetration Testing (VAPT)</h3>
+            </article>
+            <article class="topic" data-topic="vulnerability-assessment-penetration-testing-vapt">
+                <div class="topic-head">
+                    <h3>Vulnerability Assessment &amp; Penetration Testing (VAPT)</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Vulnerability Assessment &amp; Penetration Testing (VAPT)">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Techniques for testing security and identifying vulnerabilities.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.offensive-security.com/metasploit-unleashed/" class="resource" target="_blank">Metasploit Unleashed</a>
-                    <a href="https://tryhackme.com/" class="resource" target="_blank">TryHackMe</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-security-vulnerability-assessment-penetration-testing-vapt">Show resources (2)</button>
+                <div class="resources" id="res-security-vulnerability-assessment-penetration-testing-vapt" hidden>
+                    <a href="https://www.offensive-security.com/metasploit-unleashed/" class="resource" target="_blank" rel="noopener noreferrer">Metasploit Unleashed</a>
+                    <a href="https://tryhackme.com/" class="resource" target="_blank" rel="noopener noreferrer">TryHackMe</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Security Tools (Nmap, Wireshark, Burp Suite)</h3>
+            </article>
+            <article class="topic" data-topic="security-tools-nmap-wireshark-burp-suite">
+                <div class="topic-head">
+                    <h3>Security Tools (Nmap, Wireshark, Burp Suite)</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Security Tools (Nmap, Wireshark, Burp Suite)">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Common tools for security testing and network analysis.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://nmap.org/book/toc.html" class="resource" target="_blank">Nmap Documentation</a>
-                    <a href="https://www.wireshark.org/docs/" class="resource" target="_blank">Wireshark Documentation</a>
-                    <a href="https://portswigger.net/burp/documentation" class="resource" target="_blank">Burp Suite Documentation</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-security-security-tools-nmap-wireshark-burp-suite">Show resources (3)</button>
+                <div class="resources" id="res-security-security-tools-nmap-wireshark-burp-suite" hidden>
+                    <a href="https://nmap.org/book/toc.html" class="resource" target="_blank" rel="noopener noreferrer">Nmap Documentation</a>
+                    <a href="https://www.wireshark.org/docs/" class="resource" target="_blank" rel="noopener noreferrer">Wireshark Documentation</a>
+                    <a href="https://portswigger.net/burp/documentation" class="resource" target="_blank" rel="noopener noreferrer">Burp Suite Documentation</a>
                 </div>
-            </div>
-        </div>
-
-        <!-- Advanced Section -->
-        <div class="section">
+            </article>
+        </section>
+        <section class="section">
             <h2>Advanced Level</h2>
-            <div class="topic">
-                <h3>Reverse Engineering</h3>
+            <article class="topic" data-topic="reverse-engineering">
+                <div class="topic-head">
+                    <h3>Reverse Engineering</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Reverse Engineering">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Analyzing software to understand how it works.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.begin.re/" class="resource" target="_blank">Begin.RE</a>
-                    <a href="https://github.com/0xInfection/Awesome-Reversing" class="resource" target="_blank">Awesome Reversing Resources</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-security-reverse-engineering">Show resources (2)</button>
+                <div class="resources" id="res-security-reverse-engineering" hidden>
+                    <a href="https://www.begin.re/" class="resource" target="_blank" rel="noopener noreferrer">Begin.RE</a>
+                    <a href="https://github.com/0xInfection/Awesome-Reversing" class="resource" target="_blank" rel="noopener noreferrer">Awesome Reversing Resources</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Malware Analysis</h3>
+            </article>
+            <article class="topic" data-topic="malware-analysis">
+                <div class="topic-head">
+                    <h3>Malware Analysis</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Malware Analysis">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Analyzing malicious software to understand its impact.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.malware-traffic-analysis.net/training.html" class="resource" target="_blank">Malware Traffic Analysis</a>
-                    <a href="https://www.packtpub.com/product/mastering-malware-analysis/9781788992221" class="resource" target="_blank">Mastering Malware Analysis</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-security-malware-analysis">Show resources (2)</button>
+                <div class="resources" id="res-security-malware-analysis" hidden>
+                    <a href="https://www.malware-traffic-analysis.net/training.html" class="resource" target="_blank" rel="noopener noreferrer">Malware Traffic Analysis</a>
+                    <a href="https://www.packtpub.com/product/mastering-malware-analysis/9781788992221" class="resource" target="_blank" rel="noopener noreferrer">Mastering Malware Analysis</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Incident Response & Digital Forensics</h3>
+            </article>
+            <article class="topic" data-topic="incident-response-digital-forensics">
+                <div class="topic-head">
+                    <h3>Incident Response &amp; Digital Forensics</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Incident Response &amp; Digital Forensics">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Procedures for responding to attacks and collecting digital evidence.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.sans.org/cyber-security-courses/incident-handlers-handbook/" class="resource" target="_blank">SANS Incident Handler's Handbook</a>
-                    <a href="https://dfir.org/" class="resource" target="_blank">DFIR Resources</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-security-incident-response-digital-forensics">Show resources (2)</button>
+                <div class="resources" id="res-security-incident-response-digital-forensics" hidden>
+                    <a href="https://www.sans.org/cyber-security-courses/incident-handlers-handbook/" class="resource" target="_blank" rel="noopener noreferrer">SANS Incident Handler's Handbook</a>
+                    <a href="https://dfir.org/" class="resource" target="_blank" rel="noopener noreferrer">DFIR Resources</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Security Compliance & Standards (ISO 27001, NIST)</h3>
+            </article>
+            <article class="topic" data-topic="security-compliance-standards-iso-27001-nist">
+                <div class="topic-head">
+                    <h3>Security Compliance &amp; Standards (ISO 27001, NIST)</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Security Compliance &amp; Standards (ISO 27001, NIST)">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Standards and regulations for ensuring security in organizations.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.iso.org/isoiec-27001-information-security.html" class="resource" target="_blank">ISO 27001</a>
-                    <a href="https://www.nist.gov/cyberframework" class="resource" target="_blank">NIST Cybersecurity Framework</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-security-security-compliance-standards-iso-27001-nist">Show resources (2)</button>
+                <div class="resources" id="res-security-security-compliance-standards-iso-27001-nist" hidden>
+                    <a href="https://www.iso.org/isoiec-27001-information-security.html" class="resource" target="_blank" rel="noopener noreferrer">ISO 27001</a>
+                    <a href="https://www.nist.gov/cyberframework" class="resource" target="_blank" rel="noopener noreferrer">NIST Cybersecurity Framework</a>
                 </div>
-            </div>
-        </div>
+            </article>
+        </section>
     </div>
-
-    <!-- Full Roadmap Link at the bottom -->
-    <a href="https://roadmap.sh/cyber-security" class="full-roadmap-link" target="_blank">Full Roadmap Version</a>
-
-    <script>
-        document.querySelectorAll('.expand-btn').forEach(button => {
-            button.addEventListener('click', () => {
-                const resources = button.nextElementSibling;
-                resources.classList.toggle('expanded');
-                button.textContent = resources.classList.contains('expanded') ? 'Hide Resources' : 'Show Resources';
-            });
-        });
-    </script>
+    <div class="home-footer">
+        <a href="https://roadmap.sh/cyber-security" class="full-roadmap-link" target="_blank" rel="noopener noreferrer">Full Roadmap Version</a>
+    </div>
+</main>
 </body>
 </html>

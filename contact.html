@@ -3,232 +3,56 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - Developer Roadmaps</title>
-    <style>
-        :root {
-            --bg-color: #121212;
-            --card-bg: #1e1e1e;
-            --text-color: #ffffff;
-            --accent-color: #bb86fc;
-            --border-color: #333333;
-            --hover-bg: #2d2d2d;
-            --section-bg: #252526;
-            --link-color: #64b5f6;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            padding: 20px;
-        }
-
-        .header-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 20px 40px;
-            border-bottom: 1px solid var(--border-color);
-            margin-bottom: 20px;
-        }
-
-        .logo-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 10px;
-            margin-left: auto; /* Push to the right */
-        }
-
-        .logo {
-            width: 130px; /* Same size as frontend */
-            height: 130px; /* Same size as frontend */
-            background-image: url('https://al-sabeel.net/wp-content/uploads/2020/12/b1-1.png.webp');
-            background-size: contain;
-            background-repeat: no-repeat;
-            background-position: center;
-            border: 2px solid #4DB6AC;
-            border-radius: 10px;
-        }
-
-        .nav-links {
-            display: flex;
-            flex-direction: row;
-            gap: 10px;
-            margin-top: 10px;
-        }
-
-        .nav-link {
-            display: inline-block;
-            padding: 8px 15px;
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            color: #64b5f6;
-            text-decoration: none;
-            font-size: 0.9rem;
-            transition: background-color 0.3s;
-        }
-
-        .nav-link:hover {
-            background-color: var(--hover-bg);
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .contact-content {
-            display: flex;
-            align-items: center;
-            gap: 40px;
-            padding: 40px 0;
-        }
-
-        .contact-text {
-            flex: 1;
-            color: #cccccc;
-            line-height: 1.7;
-        }
-
-        .contact-text h1 {
-            color: var(--accent-color);
-            font-size: 2.5rem;
-            margin-bottom: 20px;
-        }
-
-        .contact-info {
-            margin-top: 20px;
-        }
-
-        .contact-item {
-            margin-bottom: 25px;
-            padding-bottom: 15px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .contact-item h3 {
-            color: var(--accent-color);
-            font-size: 1.3rem;
-            margin-bottom: 10px;
-        }
-
-        .social-links {
-            display: flex;
-            gap: 15px;
-            margin-top: 10px;
-        }
-
-        .social-links a {
-            color: #64b5f6;
-            text-decoration: none;
-            font-size: 1.2rem;
-        }
-
-        .social-links a:hover {
-            text-decoration: underline;
-        }
-
-        .contact-image {
-            flex: 1;
-            text-align: center;
-        }
-
-        .contact-image img {
-            max-width: 100%;
-            height: auto;
-            border-radius: 10px;
-        }
-
-        @media (max-width: 768px) {
-            .contact-content {
-                flex-direction: column;
-            }
-            
-            .header-container {
-                flex-direction: column;
-                align-items: flex-end;
-            }
-            
-            .logo-container {
-                margin-bottom: 10px;
-            }
-        }
-    </style>
+    <meta name="description" content="Contact the team behind elsabeel.tech.">
+    <meta name="color-scheme" content="light dark">
+    <title>Contact — elsabeel.tech</title>
+    <link rel="icon" type="image/png" href="al-sabeel-logo.png">
+    <script src="scripts.js"></script>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="header-container">
-        <div class="logo-container">
-            <div class="logo"></div>
-            <div class="nav-links">
-                <a href="about.html" class="nav-link">About</a>
-                <a href="index.html" class="nav-link">Home</a>
-            </div>
-        </div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="elsabeel.tech home">
+            <img class="brand-logo" src="al-sabeel-logo.png" alt="" width="32" height="42">
+            <span class="brand-name">elsabeel.tech</span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="contact.html" class="nav-link" aria-current="page">Contact</a>
+            <button type="button" class="theme-toggle" id="themeToggle" aria-label="Theme: System. Activate to change theme." title="Theme: System">
+                <span class="theme-icon" data-theme-icon aria-hidden="true">◐</span>
+                <span class="theme-label" data-theme-label>System</span>
+            </button>
+        </nav>
     </div>
+</header>
 
-    <div class="container">
-        <div class="contact-content">
-            <div class="contact-text">
-                <h1>Contact</h1>
-                <div class="contact-info">
-                    <div class="contact-item">
-                        <h3>Ibrahim Tarek</h3>
-                        <div class="social-links">
-                            <a href="https://github.com/CommanderX0" target="_blank">GitHub</a>
-                            <a href="https://www.linkedin.com/in/iqaiem/" target="_blank">LinkedIn</a>
-                        </div>
-                        <p>computer science student who is passionate about Gaming and Political structures</p>
-                    </div>
-                    <div class="contact-item">
-                        <h3>Ismail Hamada</h3>
-                        <div class="social-links">
-                            <a href="https://github.com/ih4525676-spec" target="_blank">GitHub</a>
-                            <a href="https://www.linkedin.com/in/ismail-hamada-5049b4356?utm_source=share_via&utm_content=profile&utm_medium=member_android/" target="_blank">LinkedIn</a>
-                        </div>
-                        <p>computer science student who Passionate about space and inspired by its endless possibilities </p>
-                    </div>
-                    <div class="contact-item">
-                        <h3>Islam Hamdi</h3>
-                        <div class="social-links">
-                            <a href="https://github.com/iQaiem" target="_blank">GitHub</a>
-                            <a href="https://www.linkedin.com/in/iqaiem/" target="_blank">LinkedIn</a>
-                        </div>
-                        <p>computer science student who wanna die</p>
-                    </div>
-                <div class="contact-item">
-                        <h3>Ahmed Abdelqader</h3>
-                        <div class="social-links">
-                            <a href="https://github.com/ahmedabdalqaderbarakat-sketch" target="_blank">GitHub</a>
-                            <a href="https://www.linkedin.com/in/ahmed-abdalqader-barakat-73a452294/" target="_blank">LinkedIn</a>
-                        </div>
-                        <p>computer science student who can learn any new skill in the shortest time</p>
-                    </div>
-                    <div class="contact-item">
-                        <h3>Hossamelden Yasser</h3>
-                        <div class="social-links">
-                            <a href="https://github.com/hossameldeenborg?tab=overview&from=2025-11-01&to=2025-11-21"_blank">GitHub</a>
-                            <a href="https://www.linkedin.com/in/hossam-eldeen-borg-320886336/" target="_blank">LinkedIn</a>
-                        </div>
-                        <p>coputer science student who intersting in games</p>
-                    </div>
-                </div>
-            </div>
-            <div class="contact-image">
-                <!-- Placeholder for an image if needed -->
-                <div style="width: 300px; height: 300px; background-color: var(--card-bg); border: 1px solid var(--border-color); border-radius: 10px; display: flex; align-items: center; justify-content: center;">
-                    <span style="color: #aaaaaa;">Contact Image</span>
-                </div>
-            </div>
-        </div>
+<main id="main" class="container page">
+    <div class="page-intro">
+        <p class="eyebrow">Contact</p>
+        <h1>Contact</h1>
     </div>
+    <div class="contact-list">
+        <article class="contact-item">
+            <h2>Ibrahim Tarek</h2>
+            <div class="social-links">
+                <a href="https://github.com/CommanderX0" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/iqaiem/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+            <p>computer science student who is passionate about Gaming and Political structures</p>
+        </article>
+        <article class="contact-item">
+            <h2>Islam Hamdi</h2>
+            <div class="social-links">
+                <a href="https://github.com/iarchtesla" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/iarchtesla/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+            <p>computer science student who wanna die</p>
+        </article>
+    </div>
+</main>
 </body>
 </html>

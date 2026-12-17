@@ -3,410 +3,258 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A detailed roadmap for backend development">
+    <meta name="color-scheme" content="light dark">
     <title>Backend Developer Roadmap</title>
-    <style>
-        :root {
-            --bg-color: #121212;
-            --card-bg: #1e1e1e;
-            --text-color: #ffffff;
-            --accent-color: #bb86fc;
-            --border-color: #333333;
-            --hover-bg: #2d2d2d;
-            --section-bg: #252526;
-            --link-color: #64b5f6;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            padding: 20px;
-        }
-
-        .header-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 20px 40px;
-            border-bottom: 1px solid var(--border-color);
-            margin-bottom: 20px;
-        }
-
-        .logo-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 10px;
-            margin-left: auto;
-        }
-
-        .logo {
-            width: 130px;
-            height: 130px;
-            background-image: url('https://al-sabeel.net/wp-content/uploads/2020/12/b1-1.png.webp');
-            background-size: contain;
-            background-repeat: no-repeat;
-            background-position: center;
-            border: 2px solid #4DB6AC;
-            border-radius: 10px;
-        }
-
-        .nav-links {
-            display: flex;
-            flex-direction: row;
-            gap: 10px;
-            margin-top: 10px;
-        }
-
-        .nav-link {
-            display: inline-block;
-            padding: 8px 15px;
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            color: #64b5f6;
-            text-decoration: none;
-            font-size: 0.9rem;
-            transition: background-color 0.3s;
-        }
-
-        .nav-link:hover {
-            background-color: var(--hover-bg);
-        }
-
-        .main-header {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            margin-bottom: 20px;
-        }
-
-        .back-link {
-            display: block;
-            margin: 0 auto 10px;
-            color: var(--link-color);
-            text-decoration: none;
-            font-size: 1rem;
-            text-align: center;
-        }
-
-        .back-link:hover {
-            text-decoration: underline;
-        }
-
-        h1 {
-            color: var(--accent-color);
-            font-size: 2.5rem;
-            margin-bottom: 10px;
-        }
-
-        .subtitle {
-            color: #aaaaaa;
-            font-size: 1rem;
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .section {
-            margin-bottom: 40px;
-            background-color: var(--section-bg);
-            border-radius: 8px;
-            padding: 20px;
-            border: 1px solid var(--border-color);
-        }
-
-        .section h2 {
-            color: var(--accent-color);
-            margin-bottom: 20px;
-            font-size: 1.5rem;
-        }
-
-        .topic {
-            margin-bottom: 20px;
-            padding-bottom: 15px;
-            border-bottom: 1px solid var(--border-color);
-        }
-
-        .topic h3 {
-            color: #90caf9;
-            margin-bottom: 10px;
-            font-size: 1.2rem;
-        }
-
-        .topic p {
-            color: #cccccc;
-            margin-bottom: 10px;
-        }
-
-        .resources {
-            margin-top: 10px;
-        }
-
-        .resource {
-            color: var(--link-color);
-            text-decoration: none;
-            display: block;
-            margin-bottom: 5px;
-        }
-
-        .resource:hover {
-            text-decoration: underline;
-        }
-
-        .expand-btn {
-            background-color: #333333;
-            color: white;
-            border: none;
-            padding: 10px 15px;
-            border-radius: 5px;
-            cursor: pointer;
-            margin-top: 10px;
-            transition: background-color 0.3s;
-        }
-
-        .expand-btn:hover {
-            background-color: #444444;
-        }
-
-        .resources {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s ease-out;
-        }
-
-        .resources.expanded {
-            max-height: 500px;
-        }
-
-        /* Full Roadmap Link */
-        .full-roadmap-link {
-            display: block;
-            text-align: center;
-            margin: 40px auto;
-            padding: 15px 25px;
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            color: var(--link-color);
-            text-decoration: none;
-            font-size: 1.1rem;
-            max-width: 300px;
-            transition: background-color 0.3s;
-        }
-
-        .full-roadmap-link:hover {
-            background-color: var(--hover-bg);
-        }
-
-        @media (max-width: 768px) {
-            .header-container {
-                flex-direction: column;
-                align-items: flex-end;
-            }
-            .logo-container {
-                margin-bottom: 10px;
-            }
-            .nav-links {
-                flex-direction: column;
-            }
-            .section {
-                padding: 15px;
-            }
-            .full-roadmap-link {
-                max-width: 100%;
-            }
-        }
-    </style>
+    <link rel="icon" type="image/png" href="al-sabeel-logo.png">
+    <script src="scripts.js"></script>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="header-container">
-        <div class="logo-container">
-            <div class="logo"></div>
-            <div class="nav-links">
-                <a href="about.html" class="nav-link">About</a>
-                <a href="contact.html" class="nav-link">Contact</a>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="elsabeel.tech home">
+            <img class="brand-logo" src="al-sabeel-logo.png" alt="" width="32" height="42">
+            <span class="brand-name">elsabeel.tech</span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <button type="button" class="theme-toggle" id="themeToggle" aria-label="Theme: System. Activate to change theme." title="Theme: System">
+                <span class="theme-icon" data-theme-icon aria-hidden="true">◐</span>
+                <span class="theme-label" data-theme-label>System</span>
+            </button>
+        </nav>
+    </div>
+</header>
+<main id="main" class="container roadmap">
+    <div class="roadmap-head">
+        <a href="index.html" class="back-link">← All roadmaps</a>
+        <p class="eyebrow">Roadmap</p>
+        <h1>Backend Developer Roadmap</h1>
+        <p class="subtitle">A detailed roadmap for backend development</p>
+        <div class="roadmap-progress" data-roadmap-progress="backend">
+            <div class="progress-row">
+                <span data-progress-summary>0 of 12 topics completed</span>
+                <span class="progress-pct" data-progress-percent>0%</span>
             </div>
+            <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Roadmap progress"><span class="progress-fill"></span></div>
+            <p class="progress-sub" data-progress-explored>0 explored · 12 not started</p>
+        </div>
+        <div class="roadmap-tools">
+            <button type="button" class="btn btn-secondary" id="toggleAllResources">Expand all resources</button>
+            <button type="button" class="btn btn-ghost" id="resetProgress" disabled>Reset progress</button>
         </div>
     </div>
-
-    <div class="container">
-        <div class="main-header">
-            <a href="index.html" class="back-link">← Back to Main Menu</a>
-            <h1>Backend Developer Roadmap</h1>
-            <p class="subtitle">A detailed roadmap for backend development</p>
-        </div>
-
-        <!-- Basic Section -->
-        <div class="section">
+    <div class="roadmap-body" data-track-id="backend">
+        <section class="section">
             <h2>Basic Level</h2>
-            <div class="topic">
-                <h3>Programming Language (Node.js, Python, Java, etc.)</h3>
+            <article class="topic" data-topic="programming-language-node-js-python-java-etc">
+                <div class="topic-head">
+                    <h3>Programming Language (Node.js, Python, Java, etc.)</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Programming Language (Node.js, Python, Java, etc.)">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Choose a programming language for backend development such as Node.js (JavaScript), Python (Django/Flask), Java (Spring), PHP, Ruby, Go, etc.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://nodejs.org/en/docs/" class="resource" target="_blank">Node.js Documentation</a>
-                    <a href="https://www.youtube.com/playlist?list=PL1BztTYDF-QPdTvgsjf8HOwO4ZVl_LhxS" class="resource" target="_blank">A Complete NODE JS Course Step by Step</a>
-                    <a href="https://docs.python.org/" class="resource" target="_blank">Python Documentation</a>
-                    <a href="https://spring.io/projects/spring-framework" class="resource" target="_blank">Spring Framework</a>
-                    <a href="https://www.youtube.com/watch?v=7d0c_CaHgEc" class="resource" target="_blank">Spring Boot Full Course in Tamil [2025] Spring Boot Tutorial in Tamil | Spring Framework | Tamil</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-backend-programming-language-node-js-python-java-etc">Show resources (5)</button>
+                <div class="resources" id="res-backend-programming-language-node-js-python-java-etc" hidden>
+                    <a href="https://nodejs.org/en/docs/" class="resource" target="_blank" rel="noopener noreferrer">Node.js Documentation</a>
+                    <a href="https://www.youtube.com/playlist?list=PL1BztTYDF-QPdTvgsjf8HOwO4ZVl_LhxS" class="resource" target="_blank" rel="noopener noreferrer">A Complete NODE JS Course Step by Step</a>
+                    <a href="https://docs.python.org/" class="resource" target="_blank" rel="noopener noreferrer">Python Documentation</a>
+                    <a href="https://spring.io/projects/spring-framework" class="resource" target="_blank" rel="noopener noreferrer">Spring Framework</a>
+                    <a href="https://www.youtube.com/watch?v=7d0c_CaHgEc" class="resource" target="_blank" rel="noopener noreferrer">Spring Boot Full Course in Tamil [2025] Spring Boot Tutorial in Tamil | Spring Framework | Tamil</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>HTTP & REST APIs</h3>
+            </article>
+            <article class="topic" data-topic="http-rest-apis">
+                <div class="topic-head">
+                    <h3>HTTP &amp; REST APIs</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for HTTP &amp; REST APIs">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Understanding HTTP protocol concepts, GET/POST/PUT/DELETE requests, designing and building RESTful APIs.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP" class="resource" target="_blank">MDN HTTP Guide</a>
-                    <a href="https://restfulapi.net/" class="resource" target="_blank">REST API Tutorial</a>
-                    <a href="https://www.youtube.com/watch?v=0sOvCWFmrtA" class="resource" target="_blank">Python API Development - Comprehensive Course for Beginners</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-backend-http-rest-apis">Show resources (3)</button>
+                <div class="resources" id="res-backend-http-rest-apis" hidden>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP" class="resource" target="_blank" rel="noopener noreferrer">MDN HTTP Guide</a>
+                    <a href="https://restfulapi.net/" class="resource" target="_blank" rel="noopener noreferrer">REST API Tutorial</a>
+                    <a href="https://www.youtube.com/watch?v=0sOvCWFmrtA" class="resource" target="_blank" rel="noopener noreferrer">Python API Development - Comprehensive Course for Beginners</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Git & GitHub</h3>
+            </article>
+            <article class="topic" data-topic="git-github">
+                <div class="topic-head">
+                    <h3>Git &amp; GitHub</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Git &amp; GitHub">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Git is a version control system for tracking changes in source code. GitHub is a platform for hosting repositories and collaborating on projects.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://git-scm.com/doc" class="resource" target="_blank">Official Git Documentation</a>
-                    <a href="https://docs.github.com/en" class="resource" target="_blank">GitHub Docs</a>
-                    <a href="https://www.youtube.com/watch?v=0klTgJ0_7C0" class="resource" target="_blank">Git and Github | Complete Guide (Arabic)</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-backend-git-github">Show resources (3)</button>
+                <div class="resources" id="res-backend-git-github" hidden>
+                    <a href="https://git-scm.com/doc" class="resource" target="_blank" rel="noopener noreferrer">Official Git Documentation</a>
+                    <a href="https://docs.github.com/en" class="resource" target="_blank" rel="noopener noreferrer">GitHub Docs</a>
+                    <a href="https://www.youtube.com/watch?v=0klTgJ0_7C0" class="resource" target="_blank" rel="noopener noreferrer">Git and Github | Complete Guide (Arabic)</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Databases (SQL & NoSQL)</h3>
+            </article>
+            <article class="topic" data-topic="databases-sql-nosql">
+                <div class="topic-head">
+                    <h3>Databases (SQL &amp; NoSQL)</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Databases (SQL &amp; NoSQL)">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Understanding database systems like SQL (MySQL, PostgreSQL) and NoSQL (MongoDB, Redis) and how to interact with them.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.mysql.com/" class="resource" target="_blank">MySQL Documentation</a>
-                     <a href="https://www.youtube.com/watch?v=WXk7yDqsKxs" class="resource" target="_blank">
-Harvard CS50’s Intro to Databases with SQL – Full University Course</a>
-                    <a href="https://www.postgresql.org/docs/" class="resource" target="_blank">PostgreSQL Docs</a>
-                    <a href="https://www.mongodb.com/docs/" class="resource" target="_blank">MongoDB Docs</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-backend-databases-sql-nosql">Show resources (4)</button>
+                <div class="resources" id="res-backend-databases-sql-nosql" hidden>
+                    <a href="https://www.mysql.com/" class="resource" target="_blank" rel="noopener noreferrer">MySQL Documentation</a>
+                    <a href="https://www.youtube.com/watch?v=WXk7yDqsKxs" class="resource" target="_blank" rel="noopener noreferrer">Harvard CS50’s Intro to Databases with SQL – Full University Course</a>
+                    <a href="https://www.postgresql.org/docs/" class="resource" target="_blank" rel="noopener noreferrer">PostgreSQL Docs</a>
+                    <a href="https://www.mongodb.com/docs/" class="resource" target="_blank" rel="noopener noreferrer">MongoDB Docs</a>
                 </div>
-            </div>
-        </div>
-
-        <!-- Beyond Basic Section -->
-        <div class="section">
+            </article>
+        </section>
+        <section class="section">
             <h2>Beyond Basic</h2>
-            <div class="topic">
-                <h3>Authentication & Authorization</h3>
+            <article class="topic" data-topic="authentication-authorization">
+                <div class="topic-head">
+                    <h3>Authentication &amp; Authorization</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Authentication &amp; Authorization">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Systems to protect resources and determine who can access which features, such as JWT, OAuth, Session-based Auth.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://auth0.com/docs" class="resource" target="_blank">Auth0 Documentation</a>
-                    <a href="https://jwt.io/introduction" class="resource" target="_blank">JWT Introduction</a>
-                    <a href="https://www.youtube.com/watch?v=F-sFp_AvHc8" class="resource" target="_blank">
-User Authentication in Web Apps (Passport.js, Node, Express)</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-backend-authentication-authorization">Show resources (3)</button>
+                <div class="resources" id="res-backend-authentication-authorization" hidden>
+                    <a href="https://auth0.com/docs" class="resource" target="_blank" rel="noopener noreferrer">Auth0 Documentation</a>
+                    <a href="https://jwt.io/introduction" class="resource" target="_blank" rel="noopener noreferrer">JWT Introduction</a>
+                    <a href="https://www.youtube.com/watch?v=F-sFp_AvHc8" class="resource" target="_blank" rel="noopener noreferrer">User Authentication in Web Apps (Passport.js, Node, Express)</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Server Architecture (Monolith, Microservices)</h3>
+            </article>
+            <article class="topic" data-topic="server-architecture-monolith-microservices">
+                <div class="topic-head">
+                    <h3>Server Architecture (Monolith, Microservices)</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Server Architecture (Monolith, Microservices)">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Understanding server architecture patterns like Monolith and Microservices and when to use each.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://microservices.io/" class="resource" target="_blank">Microservices Guide</a>
-                    <a href="https://www.youtube.com/playlist?list=PLgAqrVq84PDdfiDow3YVsgc1q34JD415Z" class="resource" target="_blank">Microservices Architecture in Arabic | ميكروسيرفيس بالعربي</a>
-                    <a href="https://martinfowler.com/articles/distributed-objects-microservices.html" class="resource" target="_blank">Martin Fowler on Microservices</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-backend-server-architecture-monolith-microservices">Show resources (3)</button>
+                <div class="resources" id="res-backend-server-architecture-monolith-microservices" hidden>
+                    <a href="https://microservices.io/" class="resource" target="_blank" rel="noopener noreferrer">Microservices Guide</a>
+                    <a href="https://www.youtube.com/playlist?list=PLgAqrVq84PDdfiDow3YVsgc1q34JD415Z" class="resource" target="_blank" rel="noopener noreferrer">Microservices Architecture in Arabic | ميكروسيرفيس بالعربي</a>
+                    <a href="https://martinfowler.com/articles/distributed-objects-microservices.html" class="resource" target="_blank" rel="noopener noreferrer">Martin Fowler on Microservices</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Message Queues (RabbitMQ, Kafka)</h3>
+            </article>
+            <article class="topic" data-topic="message-queues-rabbitmq-kafka">
+                <div class="topic-head">
+                    <h3>Message Queues (RabbitMQ, Kafka)</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Message Queues (RabbitMQ, Kafka)">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Systems for transferring messages between services reliably, important in distributed systems.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.rabbitmq.com/documentation.html" class="resource" target="_blank">RabbitMQ Docs</a>
-                    <a href="https://kafka.apache.org/documentation/" class="resource" target="_blank">Apache Kafka Docs</a>
-                    <a href="https://www.youtube.com/watch?v=x_TFyN9w5wA" class="resource" target="_blank">كافكا بالعربي مع محمد رجب و أحمد الإمام - كافكا تك Podcast بالعربي</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-backend-message-queues-rabbitmq-kafka">Show resources (3)</button>
+                <div class="resources" id="res-backend-message-queues-rabbitmq-kafka" hidden>
+                    <a href="https://www.rabbitmq.com/documentation.html" class="resource" target="_blank" rel="noopener noreferrer">RabbitMQ Docs</a>
+                    <a href="https://kafka.apache.org/documentation/" class="resource" target="_blank" rel="noopener noreferrer">Apache Kafka Docs</a>
+                    <a href="https://www.youtube.com/watch?v=x_TFyN9w5wA" class="resource" target="_blank" rel="noopener noreferrer">كافكا بالعربي مع محمد رجب و أحمد الإمام - كافكا تك Podcast بالعربي</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Caching (Redis, Memcached)</h3>
+            </article>
+            <article class="topic" data-topic="caching-redis-memcached">
+                <div class="topic-head">
+                    <h3>Caching (Redis, Memcached)</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Caching (Redis, Memcached)">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Using caching techniques to improve application performance and reduce database load.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://redis.io/documentation" class="resource" target="_blank">Redis Documentation</a>
-                    <a href="https://memcached.org/documentation" class="resource" target="_blank">Memcached Docs</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-backend-caching-redis-memcached">Show resources (2)</button>
+                <div class="resources" id="res-backend-caching-redis-memcached" hidden>
+                    <a href="https://redis.io/documentation" class="resource" target="_blank" rel="noopener noreferrer">Redis Documentation</a>
+                    <a href="https://memcached.org/documentation" class="resource" target="_blank" rel="noopener noreferrer">Memcached Docs</a>
                 </div>
-            </div>
-        </div>
-
-        <!-- Advanced Section -->
-        <div class="section">
+            </article>
+        </section>
+        <section class="section">
             <h2>Advanced Level</h2>
-            <div class="topic">
-                <h3>DevOps & CI/CD</h3>
+            <article class="topic" data-topic="devops-ci-cd">
+                <div class="topic-head">
+                    <h3>DevOps &amp; CI/CD</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for DevOps &amp; CI/CD">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Integrating software development with operations using tools like Docker, Kubernetes, Jenkins, GitHub Actions.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.youtube.com/watch?v=PGyhBwLyK2U" class="resource" target="_blank">DevOps with GitLab CI Course - Build Pipelines and Deploy to AWS</a>
-                    <a href="https://docs.docker.com/" class="resource" target="_blank">Docker Documentation</a>
-                    <a href="https://kubernetes.io/docs/home/" class="resource" target="_blank">Kubernetes Docs</a>
-                    <a href="https://docs.github.com/en/actions" class="resource" target="_blank">GitHub Actions</a>
-                    <a href="https://www.youtube.com/watch?v=PrusdhS2lmo&t=84s" class="resource" target="_blank">
-Docker and Kubernetes | العلبة دي فيها سوعبان</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-backend-devops-ci-cd">Show resources (5)</button>
+                <div class="resources" id="res-backend-devops-ci-cd" hidden>
+                    <a href="https://www.youtube.com/watch?v=PGyhBwLyK2U" class="resource" target="_blank" rel="noopener noreferrer">DevOps with GitLab CI Course - Build Pipelines and Deploy to AWS</a>
+                    <a href="https://docs.docker.com/" class="resource" target="_blank" rel="noopener noreferrer">Docker Documentation</a>
+                    <a href="https://kubernetes.io/docs/home/" class="resource" target="_blank" rel="noopener noreferrer">Kubernetes Docs</a>
+                    <a href="https://docs.github.com/en/actions" class="resource" target="_blank" rel="noopener noreferrer">GitHub Actions</a>
+                    <a href="https://www.youtube.com/watch?v=PrusdhS2lmo&amp;t=84s" class="resource" target="_blank" rel="noopener noreferrer">Docker and Kubernetes | العلبة دي فيها سوعبان</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>System Design</h3>
+            </article>
+            <article class="topic" data-topic="system-design">
+                <div class="topic-head">
+                    <h3>System Design</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for System Design">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Principles of designing scalable, secure, distributed systems, including concepts, patterns, and techniques.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://github.com/donnemartin/system-design-primer" class="resource" target="_blank">System Design Primer</a>
-                    <a href="https://www.hiredintech.com/system-design" class="resource" target="_blank">HiredInTech System Design</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-backend-system-design">Show resources (2)</button>
+                <div class="resources" id="res-backend-system-design" hidden>
+                    <a href="https://github.com/donnemartin/system-design-primer" class="resource" target="_blank" rel="noopener noreferrer">System Design Primer</a>
+                    <a href="https://www.hiredintech.com/system-design" class="resource" target="_blank" rel="noopener noreferrer">HiredInTech System Design</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Security (OWASP, JWT, etc.)</h3>
+            </article>
+            <article class="topic" data-topic="security-owasp-jwt-etc">
+                <div class="topic-head">
+                    <h3>Security (OWASP, JWT, etc.)</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Security (OWASP, JWT, etc.)">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Principles and techniques to protect your application from common web vulnerabilities and attacks.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://owasp.org/www-project-top-ten/" class="resource" target="_blank">OWASP Top 10</a>
-                    <a href="https://cheatsheetseries.owasp.org/" class="resource" target="_blank">OWASP Cheatsheets</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-backend-security-owasp-jwt-etc">Show resources (2)</button>
+                <div class="resources" id="res-backend-security-owasp-jwt-etc" hidden>
+                    <a href="https://owasp.org/www-project-top-ten/" class="resource" target="_blank" rel="noopener noreferrer">OWASP Top 10</a>
+                    <a href="https://cheatsheetseries.owasp.org/" class="resource" target="_blank" rel="noopener noreferrer">OWASP Cheatsheets</a>
                 </div>
-            </div>
-
-            <div class="topic">
-                <h3>Performance & Monitoring</h3>
+            </article>
+            <article class="topic" data-topic="performance-monitoring">
+                <div class="topic-head">
+                    <h3>Performance &amp; Monitoring</h3>
+                    <div class="topic-status" role="group" aria-label="Progress for Performance &amp; Monitoring">
+                        <button type="button" class="status-btn" data-state="explored" aria-pressed="false">Explored</button>
+                        <button type="button" class="status-btn" data-state="completed" aria-pressed="false">Completed</button>
+                    </div>
+                </div>
                 <p>Techniques to improve server performance and monitor system health and metrics.</p>
-                <button class="expand-btn">Show Resources</button>
-                <div class="resources">
-                    <a href="https://www.elastic.co/observability" class="resource" target="_blank">Elastic Observability</a>
-                    <a href="https://prometheus.io/docs/introduction/overview/" class="resource" target="_blank">Prometheus Docs</a>
+                <button type="button" class="expand-btn" aria-expanded="false" aria-controls="res-backend-performance-monitoring">Show resources (2)</button>
+                <div class="resources" id="res-backend-performance-monitoring" hidden>
+                    <a href="https://www.elastic.co/observability" class="resource" target="_blank" rel="noopener noreferrer">Elastic Observability</a>
+                    <a href="https://prometheus.io/docs/introduction/overview/" class="resource" target="_blank" rel="noopener noreferrer">Prometheus Docs</a>
                 </div>
-            </div>
-        </div>
+            </article>
+        </section>
     </div>
-
-    <!-- Full Roadmap Link at the bottom -->
-    <a href="https://roadmap.sh/backend" class="full-roadmap-link" target="_blank">Full Roadmap Version</a>
-
-    <script>
-        document.querySelectorAll('.expand-btn').forEach(button => {
-            button.addEventListener('click', () => {
-                const resources = button.nextElementSibling;
-                resources.classList.toggle('expanded');
-                button.textContent = resources.classList.contains('expanded') ? 'Hide Resources' : 'Show Resources';
-            });
-        });
-    </script>
+    <div class="home-footer">
+        <a href="https://roadmap.sh/backend" class="full-roadmap-link" target="_blank" rel="noopener noreferrer">Full Roadmap Version</a>
+    </div>
+</main>
 </body>
 </html>

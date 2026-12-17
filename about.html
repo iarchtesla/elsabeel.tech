@@ -3,165 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - Developer Roadmaps</title>
-    <style>
-        :root {
-            --bg-color: #121212;
-            --card-bg: #1e1e1e;
-            --text-color: #ffffff;
-            --accent-color: #bb86fc;
-            --border-color: #333333;
-            --hover-bg: #2d2d2d;
-            --section-bg: #252526;
-            --link-color: #64b5f6;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            padding: 20px;
-        }
-
-        .header-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 20px 40px;
-            border-bottom: 1px solid var(--border-color);
-            margin-bottom: 20px;
-        }
-
-        .logo-container {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 10px;
-            margin-left: auto; /* Push to the right */
-        }
-
-        .logo {
-            width: 130px; /* Same size as frontend */
-            height: 130px; /* Same size as frontend */
-            background-image: url('https://al-sabeel.net/wp-content/uploads/2020/12/b1-1.png.webp');
-            background-size: contain;
-            background-repeat: no-repeat;
-            background-position: center;
-            border: 2px solid #4DB6AC;
-            border-radius: 10px;
-        }
-
-        .nav-links {
-            display: flex;
-            flex-direction: row;
-            gap: 10px;
-            margin-top: 10px;
-        }
-
-        .nav-link {
-            display: inline-block;
-            padding: 8px 15px;
-            background-color: var(--card-bg);
-            border: 1px solid var(--border-color);
-            border-radius: 8px;
-            color: #64b5f6;
-            text-decoration: none;
-            font-size: 0.9rem;
-            transition: background-color 0.3s;
-        }
-
-        .nav-link:hover {
-            background-color: var(--hover-bg);
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .about-content {
-            display: flex;
-            align-items: center;
-            gap: 40px;
-            padding: 40px 0;
-        }
-
-        .about-text {
-            flex: 1;
-            color: #cccccc;
-            line-height: 1.7;
-        }
-
-        .about-text h1 {
-            color: var(--accent-color);
-            font-size: 2.5rem;
-            margin-bottom: 20px;
-        }
-
-        .about-text p {
-            margin-bottom: 15px;
-        }
-
-        .about-image {
-            flex: 1;
-            text-align: center;
-        }
-
-        .about-image img {
-            max-width: 100%;
-            height: auto;
-            border-radius: 10px;
-        }
-
-        @media (max-width: 768px) {
-            .about-content {
-                flex-direction: column;
-            }
-            
-            .header-container {
-                flex-direction: column;
-                align-items: flex-end;
-            }
-            
-            .logo-container {
-                margin-bottom: 10px;
-            }
-        }
-    </style>
+    <meta name="description" content="Learn about elsabeel.tech, a platform offering structured roadmaps for tech career paths.">
+    <meta name="color-scheme" content="light dark">
+    <title>About — elsabeel.tech</title>
+    <link rel="icon" type="image/png" href="al-sabeel-logo.png">
+    <script src="scripts.js"></script>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="header-container">
-        <div class="logo-container">
-            <div class="logo"></div>
-            <div class="nav-links">
-                <a href="contact.html" class="nav-link">Contact</a>
-                <a href="index.html" class="nav-link">Home</a>
-            </div>
-        </div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+    <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="elsabeel.tech home">
+            <img class="brand-logo" src="al-sabeel-logo.png" alt="" width="32" height="42">
+            <span class="brand-name">elsabeel.tech</span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link" aria-current="page">About</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+            <button type="button" class="theme-toggle" id="themeToggle" aria-label="Theme: System. Activate to change theme." title="Theme: System">
+                <span class="theme-icon" data-theme-icon aria-hidden="true">◐</span>
+                <span class="theme-label" data-theme-label>System</span>
+            </button>
+        </nav>
     </div>
+</header>
 
-    <div class="container">
-        <div class="about-content">
-            <div class="about-text">
-                <h1>About</h1>
-                <p>Welcome to Elsabeel.Tech, a platform offering structured roadmaps for tech career paths to build skills ethically and effectively. We promote self-learning inspired by cultural values like honesty and justice.</p>
-                <p>We start with tracks in Frontend, Backend, CS, Cyber Security, ML, Deep Learning, Data Science, Data Analyst, and AI Engineer—each with step-by-step guides, resources, and projects. More tracks coming soon—join us!</p>
-                
-            </div>
-            <div class="about-image">
-                <!-- Placeholder for an image if needed -->
-                <div style="width: 300px; height: 300px; background-color: var(--card-bg); border: 1px solid var(--border-color); border-radius: 10px; display: flex; align-items: center; justify-content: center;">
-                    <span style="color: #aaaaaa;">About Image</span>
-                </div>
-            </div>
+<main id="main" class="container page">
+    <div class="page-intro">
+        <p class="eyebrow">About</p>
+        <h1>About</h1>
+        <div class="prose">
+            <p>Welcome to Elsabeel.Tech, a platform offering structured roadmaps for tech career paths to build skills ethically and effectively. We promote self-learning inspired by cultural values like honesty and justice.</p>
+            <p>We start with tracks in Frontend, Backend, CS, Cyber Security, ML, Deep Learning, Data Science, Data Analyst, and AI Engineer—each with step-by-step guides, resources, and projects. More tracks coming soon—join us!</p>
         </div>
     </div>
+</main>
 </body>
 </html>
